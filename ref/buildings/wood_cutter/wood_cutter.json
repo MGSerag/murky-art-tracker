@@ -1,0 +1,39 @@
+{
+ "id": "wood_cutter",
+ "animations": {
+  "idle": {
+   "file": "idle.png",
+   "frame_size": [
+    730,
+    600
+   ],
+   "frames": 1,
+   "fps": 12,
+   "anchor": [
+    352.0,
+    574.5
+   ],
+   "loop": false,
+   "facing": "none"
+  },
+  "overrun": {
+   "file": "overrun.png",
+   "frame_size": [
+    730,
+    600
+   ],
+   "frames": 1,
+   "fps": 12,
+   "anchor": [
+    352.0,
+    574.5
+   ],
+   "loop": false,
+   "facing": "none"
+  }
+ },
+ "scale_px_per_m": 120.0,
+ "facing": "none",
+ "treatment": "oil",
+ "note": "Style-test placeholder rendered from art_src/wood_cutter.blend (tools/blender/shoot.py). anchor: the ground point under the figure. ground_speed_px_s: move the sprite at this speed (negative: backwards) so planted feet do not slide. nozzle / nozzle_dir: per frame, pixels from the frame's top left and a unit vector (y down). reversible: play backwards to leave the position."
+}

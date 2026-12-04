@@ -1,0 +1,274 @@
+{
+ "id": "safety_wall",
+ "animations": {
+  "building": {
+   "file": "building.png",
+   "frame_size": [
+    939,
+    624
+   ],
+   "frames": 1,
+   "fps": 12,
+   "anchor": [
+    399.0,
+    468.0
+   ],
+   "loop": false,
+   "facing": "none",
+   "depth": "building_depth.png",
+   "depth_scale": 1.25
+  },
+  "idle": {
+   "file": "idle.png",
+   "frame_size": [
+    939,
+    624
+   ],
+   "frames": 1,
+   "fps": 12,
+   "anchor": [
+    399.0,
+    468.0
+   ],
+   "loop": false,
+   "facing": "none",
+   "depth": "idle_depth.png",
+   "depth_scale": 1.25,
+   "glow": "idle_glow.png",
+   "veins": "idle_veins.png"
+  },
+  "damaged": {
+   "file": "damaged.png",
+   "frame_size": [
+    939,
+    624
+   ],
+   "frames": 1,
+   "fps": 12,
+   "anchor": [
+    399.0,
+    468.0
+   ],
+   "loop": false,
+   "facing": "none",
+   "depth": "damaged_depth.png",
+   "depth_scale": 1.25,
+   "glow": "damaged_glow.png",
+   "veins": "damaged_veins.png"
+  },
+  "broken": {
+   "file": "broken.png",
+   "frame_size": [
+    939,
+    624
+   ],
+   "frames": 1,
+   "fps": 12,
+   "anchor": [
+    399.0,
+    468.0
+   ],
+   "loop": false,
+   "facing": "none",
+   "depth": "broken_depth.png",
+   "depth_scale": 1.25,
+   "glow": "broken_glow.png",
+   "veins": "broken_veins.png"
+  },
+  "gate_idle": {
+   "file": "gate_idle.png",
+   "frame_size": [
+    508,
+    444
+   ],
+   "frames": 25,
+   "grid": [
+    5,
+    5
+   ],
+   "fps": 12,
+   "anchor": [
+    385.0,
+    325.0
+   ],
+   "loop": false,
+   "facing": "none",
+   "depth": "gate_idle_depth.png",
+   "depth_scale": 1.25,
+   "glow": "gate_idle_glow.png",
+   "veins": "gate_idle_veins.png"
+  },
+  "gate_damaged": {
+   "file": "gate_damaged.png",
+   "frame_size": [
+    508,
+    444
+   ],
+   "frames": 25,
+   "grid": [
+    5,
+    5
+   ],
+   "fps": 12,
+   "anchor": [
+    385.0,
+    325.0
+   ],
+   "loop": false,
+   "facing": "none",
+   "depth": "gate_damaged_depth.png",
+   "depth_scale": 1.25,
+   "glow": "gate_damaged_glow.png",
+   "veins": "gate_damaged_veins.png"
+  },
+  "gate_broken": {
+   "file": "gate_broken.png",
+   "frame_size": [
+    508,
+    444
+   ],
+   "frames": 25,
+   "grid": [
+    5,
+    5
+   ],
+   "fps": 12,
+   "anchor": [
+    385.0,
+    325.0
+   ],
+   "loop": false,
+   "facing": "none",
+   "depth": "gate_broken_depth.png",
+   "depth_scale": 1.25,
+   "glow": "gate_broken_glow.png",
+   "veins": "gate_broken_veins.png"
+  }
+ },
+ "scale_px_per_m": 120.0,
+ "facing": "none",
+ "treatment": "oil",
+ "face": {
+  "back": [
+   -94.0,
+   24.0
+  ],
+  "slant": 3.11
+ },
+ "gate": {
+  "row": 2,
+  "rows": [
+   1,
+   3
+  ],
+  "frames": 25,
+  "angles": [
+   0.0,
+   3.79,
+   7.58,
+   11.37,
+   15.17,
+   18.96,
+   22.75,
+   26.54,
+   30.33,
+   34.12,
+   37.91,
+   41.71,
+   45.5,
+   49.29,
+   53.08,
+   56.87,
+   60.66,
+   64.45,
+   68.25,
+   72.04,
+   75.83,
+   79.62,
+   83.41,
+   87.2,
+   90.99
+  ],
+  "hinge": [
+   [
+    -46.7,
+    46.5
+   ],
+   [
+    132.1,
+    104.0
+   ]
+  ],
+  "deck_px": 20.6,
+  "deck_span": [
+   [
+    42.7,
+    75.3
+   ],
+   [
+    -285.9,
+    86.4
+   ]
+  ],
+  "deck_row_x": [
+   41.9,
+   -321.5
+  ],
+  "deck_rows_x": {
+   "1": [
+    -39.0,
+    -119.6
+   ],
+   "2": [
+    41.9,
+    -321.5
+   ],
+   "3": [
+    119.6,
+    -243.8
+   ]
+  },
+  "curtain": {
+   "pipe": [
+    [
+     -48.3,
+     -314.8,
+     48.0
+    ],
+    [
+     122.3,
+     -259.9,
+     102.9
+    ]
+   ],
+   "lands": [
+    [
+     -48.3,
+     27.2,
+     48.0
+    ],
+    [
+     122.3,
+     82.1,
+     102.9
+    ]
+   ]
+  },
+  "cross_x": 50.7,
+  "cross_xs": {
+   "1": -30.1,
+   "2": 50.7,
+   "3": 128.4
+  },
+  "anims": {
+   "idle": "gate_idle",
+   "damaged": "gate_damaged",
+   "broken": "gate_broken"
+  }
+ },
+ "spent": {
+  "damaged": 0.66,
+  "broken": 0.3
+ },
+ "note": "Rendered by art_src/buildings/make_wall_glim.py (docs/art/safety_wall.md). anchor: the slot's foot line (lane.world.horizon_y + lane.view.prop_foot_dy, 898), at the slot's centre. depth: per pixel, R is the foot of that pixel's surface, offset_px = (R - 128) * depth_scale below the anchor's foot line; alpha 0 means nothing. glow: the glim's teal light, added over the image (rgb * alpha), every vein the image can show lit. veins: per glow pixel, R is its vein's fade order; the vein stays lit while hp_k > R / 255 (high goes out first). spent: per worn state, the hp_k below which the view shows that image; a vein whose fade order is at or above it is painted spent in the image (clouded glass, tarnished bands) and has no glow, so the view's image switch must use these thresholds. face: where the Murk face meets the back row's foot line, from the anchor, and slant: px of face x per px of foot y (nearer rows toward the Murk); matches murk_events.walls.face_slant. gate: the one drop gate, centred on row 2 and spanning rows (first, last), docs/art/safety_wall.md; row, cross_x and deck_row_x are the centre row's, cross_xs and deck_rows_x each spanned row's. Its leaf is the gate_<state> animations, one frame per angle (gate.angles, degrees lowered toward Eden) laid out on grid (columns, rows; row-major, every map alike), each frame in the wall's anchor with its own depth, glow and veins, drawn in each row's slice after the wall's own pixels. Its points are from the anchor: x right, y down on screen, and foot, a point's foot offset below the anchor's foot line (the depth maps' measure)."
+}

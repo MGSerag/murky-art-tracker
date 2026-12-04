@@ -1,0 +1,17 @@
+{
+ "id": "sky",
+ "layers": {
+  "sky": {
+   "file": "sky.png",
+   "size": [
+    3840,
+    2400
+   ],
+   "parallax": 0.05,
+   "tile": true,
+   "anchor": "bottom",
+   "old_top_px": 1320
+  }
+ },
+ "note": "Pre-rendered with the units' light, 6 degree camera pitch and treatment A (tools/blender/make_env.py). parallax: suggested scroll factor (1 = moves with the lane). rows_y: pixel row (from the top) where feet stand on each depth row, front first; rows are 2 m apart in depth. sky: anchor its bottom edge where the 1080 px sky's bottom edge was; old_top_px is the row where the old image started (it was extended upward only)."
+}

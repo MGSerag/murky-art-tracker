@@ -1,0 +1,146 @@
+{
+ "id": "eden_gate",
+ "animations": {
+  "building": {
+   "file": "building.png",
+   "frame_size": [
+    1522,
+    1291
+   ],
+   "frames": 1,
+   "fps": 12,
+   "anchor": [
+    653.0,
+    1128.0
+   ],
+   "loop": false,
+   "facing": "none",
+   "depth": "building_depth.png",
+   "depth_scale": 1.5,
+   "glow": "building_glow.png",
+   "veins": "building_veins.png"
+  },
+  "leaf_front": {
+   "file": "leaf_front.png",
+   "frame_size": [
+    281,
+    571
+   ],
+   "frames": 1,
+   "fps": 12,
+   "anchor": [
+    113.0,
+    450.0
+   ],
+   "loop": false,
+   "facing": "none",
+   "depth": "leaf_front_depth.png",
+   "depth_scale": 1.5
+  },
+  "leaf_back": {
+   "file": "leaf_back.png",
+   "frame_size": [
+    281,
+    572
+   ],
+   "frames": 1,
+   "fps": 12,
+   "anchor": [
+    -134.0,
+    486.0
+   ],
+   "loop": false,
+   "facing": "none",
+   "depth": "leaf_back_depth.png",
+   "depth_scale": 1.5
+  }
+ },
+ "scale_px_per_m": 120.0,
+ "facing": "none",
+ "treatment": "oil",
+ "gate": {
+  "row": 2,
+  "rows": [
+   1,
+   3
+  ],
+  "cross_x": 0.0,
+  "cross_xs": {
+   "1": 180.7,
+   "2": 0.0,
+   "3": -173.8
+  },
+  "deck_row_x": [
+   -118.7,
+   118.7
+  ],
+  "deck_rows_x": {
+   "1": [
+    62.1,
+    299.4
+   ],
+   "2": [
+    -118.7,
+    118.7
+   ],
+   "3": [
+    -292.4,
+    -55.1
+   ]
+  },
+  "kind": "slide"
+ },
+ "face": {
+  "back": [
+   473.1,
+   24
+  ],
+  "slant": -6.951
+ },
+ "face_slant": -6.951,
+ "foot_x": [
+  -626.1,
+  838.6
+ ],
+ "leaves": {
+  "front": {
+   "anim": "leaf_front",
+   "slide": [
+    -165.1,
+    23.8
+   ]
+  },
+  "back": {
+   "anim": "leaf_back",
+   "slide": [
+    264.8,
+    -38.1
+   ]
+  }
+ },
+ "lamps": [
+  [
+   -200.1,
+   -284.1
+  ],
+  [
+   200.1,
+   -341.7
+  ]
+ ],
+ "note": "Eden's gate wall (round 11 S7; the owner's pick, b: turned 36 degrees, A's sliding door over rows 1-3). Made by art_src/eden/make_eden_gate.py. anchor: on the slot foot line (lane.world.horizon_y + lane.view.prop_foot_dy), at world x lane.world.eden_x; the door's middle crosses each row's foot line at gate.cross_xs from it. depth: per pixel, R is the foot of that pixel's surface, offset_px = (R - 128) * depth_scale below the anchor's foot line; alpha 0 means nothing. leaves: each drawn shut, at its own anchor; at share s of its travel it is drawn slide * s from there, its foot map moved down by slide.y * s with it. gate: the Safety Wall's fields (WallGate.drawn()): row, rows, cross_x(s) and deck_row(s)_x, the stretch of each row's foot line through the passage. lamps: the passage's lamps, px from the anchor. post_lamps: the lamps on the posts and towers (dim glass by day, lit at night by building's glow), px from the anchor.",
+ "post_lamps": [
+  [
+   304.9,
+   -1029.3
+  ],
+  [
+   -409.9,
+   -834.0
+  ],
+  [
+   683.8,
+   -1059.7
+  ]
+ ]
+}

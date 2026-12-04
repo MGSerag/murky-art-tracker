@@ -1,0 +1,69 @@
+{
+ "id": "walker",
+ "animations": {
+  "shamble": {
+   "file": "shamble.png",
+   "frame_size": [
+    163,
+    189
+   ],
+   "frames": 16,
+   "fps": 10,
+   "anchor": [
+    69.0,
+    182.4
+   ],
+   "loop": true,
+   "ground_speed_px_s": 38.9,
+   "reversible": false
+  },
+  "lunge": {
+   "file": "lunge.png",
+   "frame_size": [
+    235,
+    185
+   ],
+   "frames": 14,
+   "fps": 12,
+   "anchor": [
+    137.0,
+    178.4
+   ],
+   "loop": false,
+   "reversible": false
+  },
+  "hurt": {
+   "file": "hurt.png",
+   "frame_size": [
+    150,
+    201
+   ],
+   "frames": 8,
+   "fps": 12,
+   "anchor": [
+    61.0,
+    194.4
+   ],
+   "loop": false,
+   "reversible": false
+  },
+  "dissolve": {
+   "file": "dissolve.png",
+   "frame_size": [
+    203,
+    186
+   ],
+   "frames": 24,
+   "fps": 12,
+   "anchor": [
+    113.0,
+    179.4
+   ],
+   "loop": false
+  }
+ },
+ "scale_px_per_m": 120.0,
+ "facing": "left",
+ "treatment": "oil",
+ "note": "Style-test placeholder rendered from art_src/walker.blend (tools/blender/shoot.py). anchor: the ground point under the figure. ground_speed_px_s: move the sprite at this speed (negative: backwards) so planted feet do not slide. nozzle / nozzle_dir: per frame, pixels from the frame's top left and a unit vector (y down). reversible: play backwards to leave the position."
+}

@@ -1,0 +1,655 @@
+{
+ "about": "The gunmetal UI kit (make_ui_kit.py). Sizes in px at 1920x1080; margin: 9-slice [left, top, right, bottom] (0: a sprite); expand: px of baked drop shadow round the piece (StyleBoxTexture expand margins).",
+ "pieces": {
+  "plate": {
+   "size": [
+    540,
+    220
+   ],
+   "margin": [
+    40,
+    40,
+    40,
+    40
+   ],
+   "expand": 14
+  },
+  "button": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    18,
+    18,
+    18,
+    18
+   ],
+   "expand": 0
+  },
+  "button_hover": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    18,
+    18,
+    18,
+    18
+   ],
+   "expand": 0
+  },
+  "button_pressed": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    18,
+    18,
+    18,
+    18
+   ],
+   "expand": 0
+  },
+  "button_disabled": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    18,
+    18,
+    18,
+    18
+   ],
+   "expand": 0
+  },
+  "big_button": {
+   "size": [
+    320,
+    80
+   ],
+   "margin": [
+    22,
+    22,
+    22,
+    22
+   ],
+   "expand": 0
+  },
+  "big_button_hover": {
+   "size": [
+    320,
+    80
+   ],
+   "margin": [
+    22,
+    22,
+    22,
+    22
+   ],
+   "expand": 0
+  },
+  "big_button_pressed": {
+   "size": [
+    320,
+    80
+   ],
+   "margin": [
+    22,
+    22,
+    22,
+    22
+   ],
+   "expand": 0
+  },
+  "big_button_disabled": {
+   "size": [
+    320,
+    80
+   ],
+   "margin": [
+    22,
+    22,
+    22,
+    22
+   ],
+   "expand": 0
+  },
+  "well": {
+   "size": [
+    128,
+    96
+   ],
+   "margin": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "expand": 0
+  },
+  "counter": {
+   "size": [
+    160,
+    56
+   ],
+   "margin": [
+    12,
+    12,
+    12,
+    12
+   ],
+   "expand": 0
+  },
+  "brass": {
+   "size": [
+    192,
+    64
+   ],
+   "margin": [
+    14,
+    14,
+    14,
+    14
+   ],
+   "expand": 0
+  },
+  "keycap": {
+   "size": [
+    40,
+    28
+   ],
+   "margin": [
+    8,
+    8,
+    8,
+    8
+   ],
+   "expand": 0
+  },
+  "bar_well": {
+   "size": [
+    96,
+    16
+   ],
+   "margin": [
+    6,
+    6,
+    6,
+    6
+   ],
+   "expand": 0
+  },
+  "lamp_on": {
+   "size": [
+    28,
+    28
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "lamp_off": {
+   "size": [
+    28,
+    28
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "pip_on": {
+   "size": [
+    24,
+    24
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "pip_off": {
+   "size": [
+    24,
+    24
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/food": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/timber": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/stone": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/wardens": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/build": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/upgrade": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/pause": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/speed1": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/speed2": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/speed3": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/menu": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/advance": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/hold": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/retreat": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/range": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/tier": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/agility": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/housing": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/eden": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/heart": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/fall_back": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/retreat_injured": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/resupply": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/materials": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/parts": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/glim": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/farm": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/culture": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/supply_post": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/safety_wall": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/watchtower": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/forward_base": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  }
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "id": "arid",
+ "layers": {
+  "far": {
+   "file": "far.png",
+   "size": [
+    2458,
+    704
+   ],
+   "parallax": 0.25,
+   "tile": true,
+   "scale_px_per_m": 32
+  },
+  "mid": {
+   "file": "mid.png",
+   "size": [
+    3840,
+    874
+   ],
+   "parallax": 0.55,
+   "tile": true,
+   "scale_px_per_m": 90,
+   "bank_px": 64
+  },
+  "ground": {
+   "file": "ground.png",
+   "size": [
+    1920,
+    216
+   ],
+   "parallax": 1.0,
+   "tile": true,
+   "scale_px_per_m": 120,
+   "rows_y": [
+    158.8,
+    133.7,
+    108.6,
+    83.5,
+    58.4
+   ]
+  }
+ },
+ "note": "Pre-rendered with the units' light, 6 degree camera pitch and treatment A (tools/blender/make_env.py). parallax: suggested scroll factor (1 = moves with the lane). rows_y: pixel row (from the top) where feet stand on each depth row, front first; rows are 2 m apart in depth."
+}

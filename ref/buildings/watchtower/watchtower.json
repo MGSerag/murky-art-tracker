@@ -1,0 +1,73 @@
+{
+ "id": "watchtower",
+ "animations": {
+  "body": {
+   "file": "body.png",
+   "frame_size": [
+    422,
+    1039
+   ],
+   "frames": 1,
+   "fps": 12,
+   "anchor": [
+    159.0,
+    999.0
+   ],
+   "loop": false,
+   "facing": "none",
+   "depth": "body_depth.png",
+   "depth_scale": 0.5
+  },
+  "rotor": {
+   "file": "rotor.png",
+   "frame_size": [
+    99,
+    92
+   ],
+   "frames": 1,
+   "fps": 12,
+   "anchor": [
+    55.0,
+    897.0
+   ],
+   "loop": false,
+   "facing": "none"
+  },
+  "guard": {
+   "file": "guard.png",
+   "frame_size": [
+    128,
+    127
+   ],
+   "frames": 1,
+   "fps": 12,
+   "anchor": [
+    70.0,
+    913.0
+   ],
+   "loop": false,
+   "facing": "none"
+  }
+ },
+ "scale_px_per_m": 120.0,
+ "facing": "none",
+ "treatment": "oil",
+ "spot": {
+  "x_from_gate": 1090.0,
+  "foot_strip_px": 30.0
+ },
+ "hub": [
+  -6.0,
+  -851.2
+ ],
+ "vane_r": 55.2,
+ "vent": [
+  -24.0,
+  -1000.3
+ ],
+ "horn_mouth": [
+  258.0,
+  -855.2
+ ],
+ "note": "Eden's watchtower (round 11 S7 E3; the owner's pick, a: iron lattice), made by art_src/eden/make_watchtower.py. anchor: its foot's middle. It stands at spot.x_from_gate px right of Eden's gate anchor (lane.world.eden_x), its foot spot.foot_strip_px below the strip's back edge (behind the back row: every row draws over it). body: the tower, the horn and its rotor housing, with a foot map (depth, offset_px = (R - 128) x depth_scale) for its rising reveal; rotor: the vanes and hub, to be turned about hub; guard: the ring in front of them. hub, vent (the steam's point), horn_mouth: px from the anchor; vane_r: the rotor's radius. It stands 1.5 m lower than the concept (a shorter lattice: the art director, for the game's frame)."
+}

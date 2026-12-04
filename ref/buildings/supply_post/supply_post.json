@@ -1,0 +1,131 @@
+{
+ "id": "supply_post",
+ "animations": {
+  "building": {
+   "file": "building.png",
+   "frame_size": [
+    448,
+    442
+   ],
+   "frames": 1,
+   "fps": 12,
+   "anchor": [
+    224.0,
+    402.0
+   ],
+   "loop": false,
+   "facing": "none",
+   "depth": "building_depth.png",
+   "depth_scale": 0.5
+  },
+  "idle": {
+   "file": "idle.png",
+   "frame_size": [
+    448,
+    442
+   ],
+   "frames": 1,
+   "fps": 12,
+   "anchor": [
+    224.0,
+    402.0
+   ],
+   "loop": false,
+   "facing": "none",
+   "depth": "idle_depth.png",
+   "depth_scale": 0.5
+  },
+  "overrun": {
+   "file": "overrun.png",
+   "frame_size": [
+    448,
+    442
+   ],
+   "frames": 1,
+   "fps": 12,
+   "anchor": [
+    224.0,
+    402.0
+   ],
+   "loop": false,
+   "facing": "none",
+   "depth": "overrun_depth.png",
+   "depth_scale": 0.5
+  },
+  "upgraded": {
+   "file": "upgraded.png",
+   "frame_size": [
+    448,
+    442
+   ],
+   "frames": 1,
+   "fps": 12,
+   "anchor": [
+    224.0,
+    402.0
+   ],
+   "loop": false,
+   "facing": "none",
+   "depth": "upgraded_depth.png",
+   "depth_scale": 0.5
+  },
+  "upgraded_overrun": {
+   "file": "upgraded_overrun.png",
+   "frame_size": [
+    448,
+    442
+   ],
+   "frames": 1,
+   "fps": 12,
+   "anchor": [
+    224.0,
+    402.0
+   ],
+   "loop": false,
+   "facing": "none",
+   "depth": "upgraded_overrun_depth.png",
+   "depth_scale": 0.5
+  }
+ },
+ "scale_px_per_m": 120.0,
+ "facing": "none",
+ "treatment": "oil",
+ "rest_spots": [
+  {
+   "offset_px": [
+    -95.0,
+    24.0
+   ],
+   "pose": "sit"
+  },
+  {
+   "offset_px": [
+    10.0,
+    49.0
+   ],
+   "pose": "stand"
+  },
+  {
+   "offset_px": [
+    105.0,
+    24.0
+   ],
+   "pose": "sit"
+  },
+  {
+   "offset_px": [
+    -170.0,
+    75.0
+   ],
+   "pose": "stand"
+  },
+  {
+   "offset_px": [
+    160.0,
+    75.0
+   ],
+   "pose": "sit"
+  }
+ ],
+ "note": "Rendered by art_src/buildings/make_slot_buildings.py (docs/art/slot_buildings.md). anchor: the slot's foot line (lane.world.horizon_y + lane.view.prop_foot_dy), at the slot's centre. depth: per pixel, R is the foot of that pixel's surface, offset_px = (R - 128) * depth_scale below the anchor's foot line; alpha 0 means nothing. rest_spots: offsets from the anchor (x right, y down); the reader derives the row from y."
+}
