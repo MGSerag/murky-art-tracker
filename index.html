@@ -57,8 +57,7 @@ section{margin-top:40px}
 .media img,.media canvas,.tile .im img,.tile .im canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
 .name{font-size:22px}
 .tag{display:inline-block;font-weight:600;font-size:12px;padding:1px 8px;border-radius:9px;border:1px solid currentColor;margin:4px 6px 4px 0}
-.tag.new{color:var(--rust)}.tag.game{color:var(--glim)}.tag.later{color:var(--brass)}
-.tag.upd{background:var(--brass);border-color:var(--brass);color:var(--panel)}
+.tag.todo{color:var(--rust)}
 .note{font-size:14px;color:var(--mute)}
 .plays{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .plays figure{margin:0;text-align:center;font-size:12px;color:var(--mute)}
@@ -119,10 +118,7 @@ footer{color:var(--mute);font-size:13px;margin-top:40px}
   <button class="chip" data-f="all" aria-pressed="true">All</button>
   <button class="chip" data-f="open" aria-pressed="false">To do</button>
   <button class="chip" data-f="done" aria-pressed="false">Finished</button>
-  <button class="chip" data-f="new" aria-pressed="false">Not drawn yet</button>
-  <button class="chip" data-f="upd" aria-pressed="false" id="updchip" hidden>Updated</button>
   <input type="search" id="q" placeholder="Search pieces" aria-label="Search pieces">
-  <button class="btn" id="seen" type="button" hidden>Mark updates as seen</button>
   <button class="btn" id="exp" type="button">Save progress file</button>
   <label class="btn" for="imp">Load progress file<input type="file" id="imp" accept=".json,application/json" hidden></label>
  </div>
@@ -147,17 +143,10 @@ if(window.claude)document.documentElement.classList.add("hosted");
 const D=JSON.parse(document.getElementById("data").textContent);
 const items=D.items,KEY="murky-art-tracker-v2";
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const TAG={game:"In game (placeholder)",new:"Not drawn yet",later:"Later"};
 const GROUPS=[["anim","Animations"],["part","Rig parts"],["img","Drawings"],["map","Maps"],["still","Screenshots"],["file","Frame data"]];
 let done={},filter="all",q="",db=null,canWrite=true,openTab={};
 try{done=JSON.parse(localStorage.getItem(KEY)||"{}")||{}}catch(e){done={}}
 const isDone=id=>!!done[id];
-/* What changed since this viewer last marked updates as seen (first visit: nothing is flagged). */
-const SEEN="murky-art-seen";let seen=null;
-try{seen=JSON.parse(localStorage.getItem(SEEN)||"null")}catch(e){}
-const nowSeen=()=>Object.fromEntries(items.map(i=>[i.id,i.h]));
-if(!seen){seen=nowSeen();try{localStorage.setItem(SEEN,JSON.stringify(seen))}catch(e){}}
-const fresh=it=>!(it.id in seen)?"New in this update":seen[it.id]!=it.h?"Updated":"";
 const base=n=>n.split("/").pop();
 
 /* Sprite players: one loop draws every visible animation. */
@@ -191,7 +180,7 @@ function lead(it){
  return it.cur.find(r=>r.k=="anim"&&pref.includes(base(r.n)))||it.cur.find(r=>r.k=="anim")||all.find(r=>["img","still","part"].includes(r.k)&&r.w);
 }
 function mediaHTML(r,cls,ref){
- if(!r)return `<div class="${cls} none">Not drawn yet</div>`;
+ if(!r)return `<div class="${cls} none"></div>`;
  return `<div class="${cls}" data-ref="${esc(ref)}" role="button" tabindex="0" aria-label="Enlarge ${esc(base(r.n))}">${r.k=="anim"?`<canvas data-anim="${esc(ref)}"></canvas>`:`<img src="${esc(r.p)}" alt="" loading="lazy">`}</div>`;
 }
 function tileHTML(r,ref){
@@ -217,14 +206,15 @@ function card(it,small){
  const g=groups(it),ot=openTab[it.id];
  const tabs=g.length?`<div class="tabs">${g.map(([k,l,list])=>`<button type="button" class="tab" data-tab="${k}" aria-expanded="${ot==k}">${l}<b>${list.length}</b></button>`).join("")}</div>`:"";
  const panel=ot&&g.find(x=>x[0]==ot)?`<div class="panel"><div class="gal">${g.find(x=>x[0]==ot)[2].map(([r,k])=>tileHTML(r,k)).join("")}</div></div>`:"";
- const fr=fresh(it),ft=fr?`<span class="tag upd">${fr}</span>`:"";
- const body=small?`<div><div class="name">${esc(it.name)}</div><span class="tag ${it.tag}">${TAG[it.tag]}</span>${ft}</div>`:
- `<div><div class="name">${esc(it.name)}</div><span class="tag ${it.tag}">${TAG[it.tag]}</span>${ft}${it.note?`<div class="note">${esc(it.note)}</div>`:""}
+ /* One status for the artist (the owner, 2026-12-06: "just leave todo"). */
+ const ft=isDone(it.id)?"":`<span class="tag todo">To do</span>`;
+ const body=small?`<div><div class="name">${esc(it.name)}</div>${ft}</div>`:
+ `<div><div class="name">${esc(it.name)}</div>${ft}${it.note?`<div class="note">${esc(it.note)}</div>`:""}
  ${L&&L.k=="still"&&it.cur.some(r=>r.k=="anim")?`<div class="plays">${it.cur.map((r,i)=>[r,"c"+i]).filter(([r])=>r.k=="anim").sort(([a],[b])=>(it.states.indexOf(a.a.name)+1||99)-(it.states.indexOf(b.a.name)+1||99)).map(([r,k])=>`<figure>${mediaHTML(r,"media",k)}<figcaption>${esc(r.a.name)}</figcaption></figure>`).join("")}</div>`:""}
  <dl class="spec">${it.parent?`<dt>Piece of</dt><dd>${link(it.parent)}</dd><dt>Layer</dt><dd>${esc(it.layer)}</dd>`:""}<dt>Size</dt><dd>${esc(it.size)}</dd>${it.copies?`<dt>Copies</dt><dd>${esc(it.copies)}</dd>`:""}${it.states?`<dt>States</dt><dd>${esc(it.states)}</dd>`:""}${partsOf(it).length?`<dt>Pieces</dt><dd>${partsOf(it).map(i=>link(i.id)).join(" · ")}</dd>`:""}${it.links&&it.links.length?`<dt>Also on it</dt><dd>${it.links.map(link).join(" · ")}</dd>`:""}</dl></div>`;
  return `<article class="card${it.parent?" piece":""}${isDone(it.id)?" done":""}" id="item-${esc(it.id)}" data-id="${esc(it.id)}"><div class="top">${mediaHTML(L,"media",lk)}${body}${tick}</div>${tabs}${panel}</article>`;
 }
-const shown=it=>(filter=="all"||(filter=="upd"?!!fresh(it):filter=="new"?it.tag=="new":filter=="done"?isDone(it.id):!isDone(it.id)))&&(!q||(it.name+" "+it.note+" "+it.states).toLowerCase().includes(q));
+const shown=it=>(filter=="all"||(filter=="done"?isDone(it.id):!isDone(it.id)))&&(!q||(it.name+" "+it.note+" "+it.states).toLowerCase().includes(q));
 function render(){
  document.getElementById("list").innerHTML=D.sections.map(([id,t,p,how])=>{
   const all=items.filter(i=>i.sec==id),v=all.filter(shown),dn=all.filter(i=>isDone(i.id)).length,ic=id=="icons";
@@ -237,11 +227,7 @@ function render(){
  document.getElementById("totbar").style.width=(tot?dn/tot*100:0)+"%";
  document.getElementById("secnav").innerHTML=D.sections.map(([id,t])=>{const a=items.filter(i=>i.sec==id);return `<a href="#${id}">${esc(t.split(":")[0])}<b>${a.filter(i=>isDone(i.id)).length}/${a.length}</b></a>`}).join("");
  if(!canWrite)document.querySelectorAll("input[data-id]").forEach(c=>c.disabled=true);
- const nf=items.filter(fresh).length;
- document.getElementById("updchip").hidden=document.getElementById("seen").hidden=!nf;
- document.getElementById("updchip").textContent=`Updated (${nf})`;
 }
-document.getElementById("seen").addEventListener("click",()=>{seen=nowSeen();try{localStorage.setItem(SEEN,JSON.stringify(seen))}catch(e){}if(filter=="upd")document.querySelector('.chip[data-f="all"]').click();else render()});
 const nref=items.reduce((s,i)=>s+i.cur.length+i.rel.length,0);
 document.getElementById("sub").textContent=`${items.length} pieces · today's drawings and references for each · built from the game at ${D.built}`;
 document.getElementById("vfxlist").innerHTML=D.vfx.map(([n,t])=>`<div><b>${esc(n)}</b>${esc(t)}</div>`).join("");
