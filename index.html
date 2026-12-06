@@ -237,7 +237,7 @@ function card(it,small){
  const fr=fresh(it),ft=fr?`<span class="tag upd">${fr}</span>`:"";
  const body=small?`<div><div class="name">${esc(it.name)}</div><span class="tag ${it.tag}">${TAG[it.tag]}</span>${ft}</div>`:
  `<div><div class="name">${esc(it.name)}</div><span class="tag ${it.tag}">${TAG[it.tag]}</span>${ft}${it.note?`<div class="note">${esc(it.note)}</div>`:""}
- ${L&&L.k=="still"&&it.cur.some(r=>r.k=="anim")?`<div class="plays">${it.cur.map((r,i)=>[r,"c"+i]).filter(([r])=>r.k=="anim").map(([r,k])=>`<figure>${mediaHTML(r,"media",k)}<figcaption>${esc(r.a.name)}</figcaption></figure>`).join("")}</div>`:""}
+ ${L&&L.k=="still"&&it.cur.some(r=>r.k=="anim")?`<div class="plays">${it.cur.map((r,i)=>[r,"c"+i]).filter(([r])=>r.k=="anim").sort(([a],[b])=>(it.states.indexOf(a.a.name)+1||99)-(it.states.indexOf(b.a.name)+1||99)).map(([r,k])=>`<figure>${mediaHTML(r,"media",k)}<figcaption>${esc(r.a.name)}</figcaption></figure>`).join("")}</div>`:""}
  <dl class="spec">${it.parent?`<dt>Piece of</dt><dd>${link(it.parent)}</dd><dt>Layer</dt><dd>${esc(it.layer)}</dd>`:""}<dt>Size</dt><dd>${esc(it.size)}</dd>${it.copies?`<dt>Copies</dt><dd>${esc(it.copies)}</dd>`:""}${it.states?`<dt>States</dt><dd>${esc(it.states)}</dd>`:""}${partsOf(it).length?`<dt>Pieces</dt><dd>${partsOf(it).map(i=>link(i.id)).join(" · ")}</dd>`:""}${it.links&&it.links.length?`<dt>Also on it</dt><dd>${it.links.map(link).join(" · ")}</dd>`:""}</dl></div>`;
  return `<article class="card${it.parent?" piece":""}${isDone(it.id)?" done":""}" id="item-${esc(it.id)}" data-id="${esc(it.id)}"><div class="top">${mediaHTML(L,"media",lk)}${body}${tick}</div>${tabs}${panel}</article>`;
 }
