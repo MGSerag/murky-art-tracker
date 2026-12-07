@@ -1,0 +1,118 @@
+{
+ "id": "culture",
+ "layer": "mid",
+ "parallax": 0.55,
+ "at": [
+  1238,
+  548
+ ],
+ "size": [
+  670,
+  468
+ ],
+ "px_per_m": 26.88,
+ "hazed": 0.22,
+ "foot": [
+  334.8,
+  368.8
+ ],
+ "states": {
+  "building": {
+   "file": "building.png",
+   "box": [
+    12,
+    167,
+    387,
+    204
+   ]
+  },
+  "level1": {
+   "file": "level1.png",
+   "box": [
+    28,
+    11,
+    280,
+    363
+   ]
+  },
+  "level2": {
+   "file": "level2.png",
+   "box": [
+    28,
+    11,
+    354,
+    362
+   ]
+  },
+  "level3": {
+   "file": "level3.png",
+   "box": [
+    28,
+    11,
+    428,
+    362
+   ]
+  },
+  "level4": {
+   "file": "level4.png",
+   "box": [
+    28,
+    11,
+    503,
+    362
+   ]
+  },
+  "level5": {
+   "file": "level5.png",
+   "box": [
+    28,
+    12,
+    577,
+    361
+   ]
+  },
+  "pad": {
+   "file": "pad.png",
+   "box": [
+    12,
+    363,
+    646,
+    91
+   ]
+  }
+ },
+ "lamps": "lamps.png",
+ "smoke": {
+  "level1": [
+   [
+    69.8,
+    6.9
+   ]
+  ],
+  "level2": [
+   [
+    69.8,
+    6.9
+   ]
+  ],
+  "level3": [
+   [
+    69.8,
+    6.9
+   ]
+  ],
+  "level4": [
+   [
+    69.8,
+    6.9
+   ]
+  ],
+  "level5": [
+   [
+    69.8,
+    6.9
+   ]
+  ]
+ },
+ "note": "The glim culture (AR1), in Eden's mid layer at the spot the owner approved (between places 1 and 2, at place 2's depth): `at` / `size` its frame on the layer image, the canvas of art/buildings/eden_places/eden_places.json (its `origin` puts a layer image in its layer node). It draws over the layer image (nothing of the layer is held out of it). States, one frame: building (under construction), level1..level5 (one vat more each); pad (its terrace) under every state; lamps: the vat house's lit windows (R the light, G each window's own seed), for every level. foot: the pad's front middle; smoke: per level, [x, y, scale] in frame px. Made by art_src/buildings/refs/make_culture.py."
+}

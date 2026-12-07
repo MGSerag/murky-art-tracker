@@ -1,0 +1,55 @@
+{
+ "id": "armoury",
+ "layer": "mid",
+ "parallax": 0.55,
+ "at": [
+  1764,
+  546
+ ],
+ "size": [
+  1096,
+  650
+ ],
+ "px_per_m": 38.64,
+ "hazed": 0.22,
+ "foot": [
+  571.2,
+  513.1
+ ],
+ "states": {
+  "idle": {
+   "file": "idle.png",
+   "box": [
+    73,
+    12,
+    946,
+    509
+   ]
+  },
+  "pad": {
+   "file": "pad.png",
+   "box": [
+    14,
+    484,
+    1068,
+    154
+   ]
+  }
+ },
+ "lamps": "lamps.png",
+ "smoke": {
+  "idle": [
+   [
+    690.7,
+    6.4,
+    1.129
+   ],
+   [
+    162.7,
+    321.7,
+    1.12
+   ]
+  ]
+ },
+ "note": "The armoury (AR1), in Eden's mid layer at the spot the owner approved (spot 1: the lawn in front of places 2 and 3; world x 8.0..33.0 m, front y 46.0 m, ground 4.20 m): `at` / `size` its frame on the layer image, the canvas of art/buildings/eden_places/eden_places.json (its `origin` puts a layer image in its layer node). It draws over the layer image (nothing of the layer is held out of it). One state, idle: the armoury is there always (GDD \u00a78), so it is never built. pad (its terrace) under it; lamps: its lit windows, lamps, hearth and lamplit back wall (R the light, G each lamp's own seed). foot: the pad's front middle; smoke: [x, y, scale] in frame px (the forge's chimney and the engine's flue). At the start camera the gate's deck hides the yard's left end (the glim tank). Made by art_src/buildings/refs/make_armoury.py."
+}

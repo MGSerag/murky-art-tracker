@@ -1,0 +1,60 @@
+{
+ "id": "quarry",
+ "animations": {
+  "building": {
+   "file": "building.png",
+   "frame_size": [
+    830,
+    666
+   ],
+   "frames": 1,
+   "fps": 12,
+   "anchor": [
+    388.0,
+    626.0
+   ],
+   "loop": false,
+   "facing": "none",
+   "depth": "building_depth.png",
+   "depth_scale": 0.5
+  },
+  "idle": {
+   "file": "idle.png",
+   "frame_size": [
+    830,
+    666
+   ],
+   "frames": 1,
+   "fps": 12,
+   "anchor": [
+    388.0,
+    626.0
+   ],
+   "loop": false,
+   "facing": "none",
+   "depth": "idle_depth.png",
+   "depth_scale": 0.5
+  },
+  "overrun": {
+   "file": "overrun.png",
+   "frame_size": [
+    830,
+    666
+   ],
+   "frames": 1,
+   "fps": 12,
+   "anchor": [
+    388.0,
+    626.0
+   ],
+   "loop": false,
+   "facing": "none",
+   "depth": "overrun_depth.png",
+   "depth_scale": 0.5
+  }
+ },
+ "scale_px_per_m": 120.0,
+ "facing": "none",
+ "treatment": "oil",
+ "note": "Rendered by art_src/buildings/refs/make_outside_slots.py from the reference pick quarry a (docs/art/references.md). anchor: the slot's foot line (lane.world.horizon_y + lane.view.prop_foot_dy), at the slot's centre. depth: per pixel, R is the foot of that pixel's surface, offset_px = (R - 128) * depth_scale below the anchor's foot line; alpha 0 means nothing."
+}
