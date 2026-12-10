@@ -689,6 +689,84 @@
     0
    ],
    "expand": 0
+  },
+  "icons/sidestep": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/agility2": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/tank": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/mortar": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/rockets": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/mecha": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
   }
  }
 }
