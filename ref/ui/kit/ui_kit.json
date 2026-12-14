@@ -690,6 +690,19 @@
    ],
    "expand": 0
   },
+  "icons/spray_cannon": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
   "icons/sidestep": {
    "size": [
     96,
