@@ -34,6 +34,15 @@
     1068,
     154
    ]
+  },
+  "building": {
+   "file": "building.png",
+   "box": [
+    107,
+    236,
+    910,
+    278
+   ]
   }
  },
  "lamps": "lamps.png",

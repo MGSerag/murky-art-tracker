@@ -1,0 +1,77 @@
+{
+ "id": "motor_works",
+ "animations": {
+  "idle": {
+   "file": "idle.png",
+   "frame_size": [
+    3256,
+    1112
+   ],
+   "frames": 1,
+   "fps": 12,
+   "anchor": [
+    1506.0,
+    1068.0
+   ],
+   "loop": false,
+   "facing": "none"
+  },
+  "overrun": {
+   "file": "overrun.png",
+   "frame_size": [
+    3256,
+    1112
+   ],
+   "frames": 1,
+   "fps": 12,
+   "anchor": [
+    1506.0,
+    1068.0
+   ],
+   "loop": false,
+   "facing": "none"
+  },
+  "building": {
+   "file": "building.png",
+   "frame_size": [
+    3256,
+    1112
+   ],
+   "frames": 1,
+   "fps": 12,
+   "anchor": [
+    1506.0,
+    1068.0
+   ],
+   "loop": false,
+   "facing": "none"
+  }
+ },
+ "scale_px_per_m": 120.0,
+ "facing": "none",
+ "treatment": "oil",
+ "note": "Boss 4's building, the Mouth's, the owner's pick (concept 4c, chassis on the bench), rendered by art_src/buildings/motor_works.py from art_src/concepts/make_concepts_bosses.py. idle: freed (lamps lit, the shed's furnace glow, husk heaps at its walls, its water a dull grey-green); overrun: held, the Murk climbing it, its water the Murk's matte water. One frame, one anchor: the ground point under the building's foot (its lane front's middle, on the prop foot line). smoke (the iron stack's mouth) and steam (the beam engine's cylinder and the boiler drum's): per state, [x, y, scale] in frame px, scale the concept's plume size (1 = its base puff); not painted, freed only. building: its building site (docs/specs/building_phases.md BP2), drawn by art_src/buildings/building_sites.py on the same frame and anchor; matte, no lamps.",
+ "smoke": {
+  "idle": [
+   [
+    2215.9,
+    24.0,
+    2.6
+   ]
+  ]
+ },
+ "steam": {
+  "idle": [
+   [
+    1541.4,
+    124.9,
+    2.0
+   ],
+   [
+    1881.6,
+    6.6,
+    2.6
+   ]
+  ]
+ }
+}

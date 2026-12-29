@@ -14,7 +14,9 @@
     574.5
    ],
    "loop": false,
-   "facing": "none"
+   "facing": "none",
+   "depth": "idle_depth.png",
+   "depth_scale": 0.5
   },
   "overrun": {
    "file": "overrun.png",
@@ -29,11 +31,31 @@
     574.5
    ],
    "loop": false,
-   "facing": "none"
+   "facing": "none",
+   "depth": "overrun_depth.png",
+   "depth_scale": 0.5
+  },
+  "building": {
+   "file": "building.png",
+   "frame_size": [
+    730,
+    600
+   ],
+   "frames": 1,
+   "fps": 12,
+   "anchor": [
+    352.0,
+    574.5
+   ],
+   "loop": false,
+   "facing": "none",
+   "depth": "building_depth.png",
+   "depth_scale": 0.5
   }
  },
  "scale_px_per_m": 120.0,
  "facing": "none",
  "treatment": "oil",
- "note": "Style-test placeholder rendered from art_src/wood_cutter.blend (tools/blender/shoot.py). anchor: the ground point under the figure. ground_speed_px_s: move the sprite at this speed (negative: backwards) so planted feet do not slide. nozzle / nozzle_dir: per frame, pixels from the frame's top left and a unit vector (y down). reversible: play backwards to leave the position."
+ "door_px": -125,
+ "note": "Style-test placeholder rendered from art_src/wood_cutter.blend (tools/blender/shoot.py). anchor: the ground point under the figure. ground_speed_px_s: move the sprite at this speed (negative: backwards) so planted feet do not slide. nozzle / nozzle_dir: per frame, pixels from the frame's top left and a unit vector (y down). reversible: play backwards to leave the position. building: its building site (docs/specs/building_phases.md BP2), made by art_src/buildings/make_wood_cutter_site.py from the same model, on the same frame and anchor; matte. depth: per pixel, R is the foot of that pixel's surface, offset_px = (R - 128) * depth_scale below the anchor's foot line; alpha 0 means nothing (made by art_src/buildings/make_wood_cutter_depth.py, the quarry's rule). door_px: where a way meets the building (its door, or the opening a way reaches), art px right of the picture's middle (negative: left)."
 }

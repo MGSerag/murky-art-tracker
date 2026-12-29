@@ -1,0 +1,54 @@
+{
+ "id": "war_factory",
+ "animations": {
+  "idle": {
+   "file": "idle.png",
+   "frame_size": [
+    2618,
+    1158
+   ],
+   "frames": 1,
+   "fps": 12,
+   "anchor": [
+    1346.0,
+    1114.0
+   ],
+   "loop": false,
+   "facing": "none"
+  },
+  "overrun": {
+   "file": "overrun.png",
+   "frame_size": [
+    2618,
+    1158
+   ],
+   "frames": 1,
+   "fps": 12,
+   "anchor": [
+    1346.0,
+    1114.0
+   ],
+   "loop": false,
+   "facing": "none"
+  },
+  "building": {
+   "file": "building.png",
+   "frame_size": [
+    2618,
+    1158
+   ],
+   "frames": 1,
+   "fps": 12,
+   "anchor": [
+    1346.0,
+    1114.0
+   ],
+   "loop": false,
+   "facing": "none"
+  }
+ },
+ "scale_px_per_m": 120.0,
+ "facing": "none",
+ "treatment": "oil",
+ "note": "Boss 2's building, the owner's pick (concept 2a, the barrel roof), rendered by art_src/buildings/war_factory.py from art_src/concepts/make_concepts_bosses.py. idle: freed (lamps lit, the furnace glowing, husk heaps at its walls); overrun: held, the Murk climbing it. One frame, one anchor: the ground point under the building's foot (its lane front's middle, on the prop foot line). building: its building site (docs/specs/building_phases.md BP2), drawn by art_src/buildings/building_sites.py on the same frame and anchor; matte, no lamps."
+}

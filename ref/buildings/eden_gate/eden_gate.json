@@ -4,14 +4,14 @@
   "building": {
    "file": "building.png",
    "frame_size": [
-    1522,
-    1291
+    1424,
+    1383
    ],
    "frames": 1,
    "fps": 12,
    "anchor": [
-    653.0,
-    1128.0
+    592.0,
+    1229.0
    ],
    "loop": false,
    "facing": "none",
@@ -23,14 +23,14 @@
   "leaf_front": {
    "file": "leaf_front.png",
    "frame_size": [
-    281,
-    571
+    352,
+    815
    ],
    "frames": 1,
    "fps": 12,
    "anchor": [
-    113.0,
-    450.0
+    184.0,
+    683.0
    ],
    "loop": false,
    "facing": "none",
@@ -40,21 +40,141 @@
   "leaf_back": {
    "file": "leaf_back.png",
    "frame_size": [
-    281,
-    572
+    352,
+    786
    ],
    "frames": 1,
    "fps": 12,
    "anchor": [
-    -134.0,
-    486.0
+    -135.0,
+    700.0
    ],
    "loop": false,
    "facing": "none",
    "depth": "leaf_back_depth.png",
    "depth_scale": 1.5
+  },
+  "building_damaged": {
+   "file": "building_damaged.png",
+   "frame_size": [
+    1424,
+    1383
+   ],
+   "frames": 1,
+   "fps": 12,
+   "anchor": [
+    592.0,
+    1229.0
+   ],
+   "loop": false,
+   "facing": "none",
+   "depth": "building_damaged_depth.png",
+   "depth_scale": 1.5,
+   "glow": "building_damaged_glow.png",
+   "veins": "building_damaged_veins.png"
+  },
+  "leaf_front_damaged": {
+   "file": "leaf_front_damaged.png",
+   "frame_size": [
+    352,
+    815
+   ],
+   "frames": 1,
+   "fps": 12,
+   "anchor": [
+    184.0,
+    683.0
+   ],
+   "loop": false,
+   "facing": "none",
+   "depth": "leaf_front_damaged_depth.png",
+   "depth_scale": 1.5
+  },
+  "leaf_back_damaged": {
+   "file": "leaf_back_damaged.png",
+   "frame_size": [
+    352,
+    786
+   ],
+   "frames": 1,
+   "fps": 12,
+   "anchor": [
+    -135.0,
+    700.0
+   ],
+   "loop": false,
+   "facing": "none",
+   "depth": "leaf_back_damaged_depth.png",
+   "depth_scale": 1.5
+  },
+  "building_broken": {
+   "file": "building_broken.png",
+   "frame_size": [
+    1424,
+    1383
+   ],
+   "frames": 1,
+   "fps": 12,
+   "anchor": [
+    592.0,
+    1229.0
+   ],
+   "loop": false,
+   "facing": "none",
+   "depth": "building_broken_depth.png",
+   "depth_scale": 1.5,
+   "glow": "building_broken_glow.png",
+   "veins": "building_broken_veins.png"
+  },
+  "leaf_front_broken": {
+   "file": "leaf_front_broken.png",
+   "frame_size": [
+    352,
+    815
+   ],
+   "frames": 1,
+   "fps": 12,
+   "anchor": [
+    184.0,
+    683.0
+   ],
+   "loop": false,
+   "facing": "none",
+   "depth": "leaf_front_broken_depth.png",
+   "depth_scale": 1.5
+  },
+  "leaf_back_broken": {
+   "file": "leaf_back_broken.png",
+   "frame_size": [
+    352,
+    786
+   ],
+   "frames": 1,
+   "fps": 12,
+   "anchor": [
+    -135.0,
+    700.0
+   ],
+   "loop": false,
+   "facing": "none",
+   "depth": "leaf_back_broken_depth.png",
+   "depth_scale": 1.5
   }
  },
+ "post_lamps": [
+  [
+   442.6,
+   -1329.6
+  ],
+  [
+   -347.9,
+   -1147.2
+  ],
+  [
+   539.9,
+   -1227.7
+  ]
+ ],
  "scale_px_per_m": 120.0,
  "facing": "none",
  "treatment": "oil",
@@ -99,48 +219,82 @@
  },
  "face_slant": -6.951,
  "foot_x": [
-  -626.1,
-  838.6
+  -564.0,
+  653.0
  ],
  "leaves": {
   "front": {
    "anim": "leaf_front",
    "slide": [
-    -165.1,
-    23.8
+    -237.0,
+    34.1
+   ],
+   "foot": [
+    82.5,
+    129.0
    ]
   },
   "back": {
    "anim": "leaf_back",
    "slide": [
-    264.8,
-    -38.1
+    336.7,
+    -48.4
+   ],
+   "foot": [
+    36.0,
+    82.5
    ]
   }
  },
  "lamps": [
   [
-   -200.1,
-   -284.1
+   -272.1,
+   -530.3
   ],
   [
-   200.1,
-   -341.7
+   272.1,
+   -608.6
   ]
  ],
- "note": "Eden's gate wall (round 11 S7; the owner's pick, b: turned 36 degrees, A's sliding door over rows 1-3). Made by art_src/eden/make_eden_gate.py. anchor: on the slot foot line (lane.world.horizon_y + lane.view.prop_foot_dy), at world x lane.world.eden_x; the door's middle crosses each row's foot line at gate.cross_xs from it. depth: per pixel, R is the foot of that pixel's surface, offset_px = (R - 128) * depth_scale below the anchor's foot line; alpha 0 means nothing. leaves: each drawn shut, at its own anchor; at share s of its travel it is drawn slide * s from there, its foot map moved down by slide.y * s with it. gate: the Safety Wall's fields (WallGate.drawn()): row, rows, cross_x(s) and deck_row(s)_x, the stretch of each row's foot line through the passage. lamps: the passage's lamps, px from the anchor. post_lamps: the lamps on the posts and towers (dim glass by day, lit at night by building's glow), px from the anchor.",
- "post_lamps": [
-  [
-   304.9,
-   -1029.3
+ "note": "Eden's gate wall (round 11 S7; the owner's pick, b: turned 36 degrees, A's sliding door over rows 1-3). Made by art_src/eden/make_eden_gate.py. anchor: on the slot foot line (lane.world.horizon_y + lane.view.prop_foot_dy), at world x lane.world.eden_x; the door's middle crosses each row's foot line at gate.cross_xs from it. depth: per pixel, R is the foot of that pixel's surface, offset_px = (R - 128) * depth_scale below the anchor's foot line; alpha 0 means nothing. leaves: each drawn shut, at its own anchor; at share s of its travel it is drawn slide * s from there, its foot map moved down by slide.y * s with it. gate: the Safety Wall's fields (WallGate.drawn()): row, rows, cross_x(s) and deck_row(s)_x, the stretch of each row's foot line through the passage. lamps: the passage's lamps, px from the anchor. post_lamps: the lamps on the posts and towers (dim glass by day, lit at night by building's glow), px from the anchor. doorway: the door's line across the road, line[0] at the road's back edge and line[1] at its front edge, px from the anchor (road_y: those edges, px below the anchor); Eden is left of it. leaves.<n>.foot: the shut leaf's foot range [least, greatest], px below the anchor's foot line (as its depth map), over its opaque pixels. wear: the gate's states as the Safety Wall's (idle, damaged, broken), each state's animation for the wall (building_<state>, with its depth, glow and veins) and each leaf (leaf_<n>_<state>, with depth), in its idle's frame pixel for pixel, so the view can cross-fade; made by --wear (eden_gate_wear.py).",
+ "doorway": {
+  "line": [
+   [
+    493.5,
+    4.0
+   ],
+   [
+    -396.2,
+    132.0
+   ]
   ],
-  [
-   -409.9,
-   -834.0
-  ],
-  [
-   683.8,
-   -1059.7
+  "road_y": [
+   4.0,
+   132.0
   ]
- ]
+ },
+ "wear": {
+  "states": [
+   "idle",
+   "damaged",
+   "broken"
+  ],
+  "building": {
+   "idle": "building",
+   "damaged": "building_damaged",
+   "broken": "building_broken"
+  },
+  "leaves": {
+   "front": {
+    "idle": "leaf_front",
+    "damaged": "leaf_front_damaged",
+    "broken": "leaf_front_broken"
+   },
+   "back": {
+    "idle": "leaf_back",
+    "damaged": "leaf_back_damaged",
+    "broken": "leaf_back_broken"
+   }
+  }
+ }
 }

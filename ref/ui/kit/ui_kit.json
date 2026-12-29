@@ -780,6 +780,162 @@
     0
    ],
    "expand": 0
+  },
+  "icons/concrete_wall": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/trooper": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/artillery": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/mill": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/barracks": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/foundry": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/gunsmith": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/eden_workshop": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/builders_yard": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/infirmary": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/rapid_fire": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
+  },
+  "icons/long_shot": {
+   "size": [
+    96,
+    96
+   ],
+   "margin": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "expand": 0
   }
  }
 }

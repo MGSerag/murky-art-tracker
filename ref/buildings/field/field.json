@@ -56,5 +56,6 @@
  "scale_px_per_m": 120.0,
  "facing": "none",
  "treatment": "oil",
- "note": "Rendered by art_src/buildings/refs/make_outside_slots.py from the reference pick farm a (docs/art/references.md). anchor: the slot's foot line (lane.world.horizon_y + lane.view.prop_foot_dy), at the slot's centre. depth: per pixel, R is the foot of that pixel's surface, offset_px = (R - 128) * depth_scale below the anchor's foot line; alpha 0 means nothing."
+ "door_px": 264,
+ "note": "Rendered by art_src/buildings/refs/make_outside_slots.py from the reference pick farm a (docs/art/references.md). anchor: the slot's foot line (lane.world.horizon_y + lane.view.prop_foot_dy), at the slot's centre. depth: per pixel, R is the foot of that pixel's surface, offset_px = (R - 128) * depth_scale below the anchor's foot line; alpha 0 means nothing. door_px: where a way meets the building (its door, or the opening a way reaches), art px right of the picture's middle (negative: left)."
 }

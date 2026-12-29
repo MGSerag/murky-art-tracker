@@ -1,0 +1,82 @@
+{
+ "id": "brickworks",
+ "animations": {
+  "idle": {
+   "file": "idle.png",
+   "frame_size": [
+    2518,
+    1174
+   ],
+   "frames": 1,
+   "fps": 12,
+   "anchor": [
+    1384.0,
+    1130.0
+   ],
+   "loop": false,
+   "facing": "none"
+  },
+  "overrun": {
+   "file": "overrun.png",
+   "frame_size": [
+    2518,
+    1174
+   ],
+   "frames": 1,
+   "fps": 12,
+   "anchor": [
+    1384.0,
+    1130.0
+   ],
+   "loop": false,
+   "facing": "none"
+  },
+  "building": {
+   "file": "building.png",
+   "frame_size": [
+    2518,
+    1174
+   ],
+   "frames": 1,
+   "fps": 12,
+   "anchor": [
+    1384.0,
+    1130.0
+   ],
+   "loop": false,
+   "facing": "none"
+  }
+ },
+ "scale_px_per_m": 120.0,
+ "facing": "none",
+ "treatment": "oil",
+ "note": "Boss 3's building, the owner's pick (concept 3b, three bottle kilns), rendered by art_src/buildings/brickworks.py from art_src/concepts/make_concepts_bosses.py. idle: freed (lamps lit, husk heaps at its walls); overrun: held, the Murk climbing it. One frame, one anchor: the ground point under the building's foot (its lane front's middle, on the prop foot line). smoke (the kilns' mouths) and steam (the mortar's): per state, [x, y, scale] in frame px, scale the concept's plume size (1 = its base puff); not painted, freed only. building: its building site (docs/specs/building_phases.md BP2), drawn by art_src/buildings/building_sites.py on the same frame and anchor; matte, no lamps.",
+ "smoke": {
+  "idle": [
+   [
+    771.0,
+    138.5,
+    2.8
+   ],
+   [
+    1076.2,
+    216.8,
+    2.8
+   ],
+   [
+    1381.4,
+    116.2,
+    2.8
+   ]
+  ]
+ },
+ "steam": {
+  "idle": [
+   [
+    2053.5,
+    54.3,
+    1.6
+   ]
+  ]
+ }
+}

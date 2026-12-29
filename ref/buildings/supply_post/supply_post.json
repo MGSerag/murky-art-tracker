@@ -127,5 +127,6 @@
    "pose": "sit"
   }
  ],
- "note": "Rendered by art_src/buildings/make_slot_buildings.py (docs/art/slot_buildings.md). anchor: the slot's foot line (lane.world.horizon_y + lane.view.prop_foot_dy), at the slot's centre. depth: per pixel, R is the foot of that pixel's surface, offset_px = (R - 128) * depth_scale below the anchor's foot line; alpha 0 means nothing. rest_spots: offsets from the anchor (x right, y down); the reader derives the row from y."
+ "door_px": 0,
+ "note": "Rendered by art_src/buildings/make_slot_buildings.py (docs/art/slot_buildings.md). anchor: the slot's foot line (lane.world.horizon_y + lane.view.prop_foot_dy), at the slot's centre. depth: per pixel, R is the foot of that pixel's surface, offset_px = (R - 128) * depth_scale below the anchor's foot line; alpha 0 means nothing. rest_spots: offsets from the anchor (x right, y down); the reader derives the row from y. door_px: where a way meets the building (its door, or the opening a way reaches), art px right of the picture's middle (negative: left)."
 }

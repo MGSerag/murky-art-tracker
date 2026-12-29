@@ -1,0 +1,89 @@
+{
+ "id": "gantry",
+ "layer": "near",
+ "parallax": 1.0,
+ "origin": [
+  -120,
+  -710.0
+ ],
+ "at": [
+  116,
+  626
+ ],
+ "size": [
+  612,
+  750
+ ],
+ "world_at": [
+  -4,
+  -84.0
+ ],
+ "anchor": [
+  341.5,
+  707.0
+ ],
+ "world_x": 337.5,
+ "px_per_m": 53.12,
+ "stages": {
+  "footing": "footing.png",
+  "steel": "steel.png",
+  "missile": "missile.png",
+  "ready": "ready.png"
+ },
+ "order": [
+  "footing",
+  "steel",
+  "missile",
+  "ready"
+ ],
+ "lamps": "lamps.png",
+ "vents": {
+  "plume": [
+   329.9,
+   649.9
+  ],
+  "valves": [
+   [
+    381.8,
+    488.2
+   ],
+   [
+    381.8,
+    303.9
+   ],
+   [
+    294.7,
+    573.6
+   ]
+  ]
+ },
+ "flight": {
+  "file": "missile_flight.png",
+  "at": [
+   250,
+   138
+  ],
+  "size": [
+   184,
+   578
+  ],
+  "nozzle": [
+   91.5,
+   559.8
+  ],
+  "middle": [
+   91.5,
+   288.0
+  ],
+  "nose": [
+   91.5,
+   3.9
+  ]
+ },
+ "spot_m": [
+  -20.0,
+  24.0
+ ],
+ "treatment": "oil",
+ "note": "Eden's missile gantry (heart_finale rule 6; the owner's pick a, steel lattice), made by art_src/eden/make_gantry.py through Eden's shared perspective camera on the near layer's canvas. layer near: drawn as art/env/eden's near layer is (parallax 1, image px + origin = world px), over it and under Eden's gate. Every stage fills the frame `size` px with its top-left `at` in the near layer's image px (world_at in world px), pixel for pixel; show one at a time, in order: footing (the site), steel (the lattice up, no missile), missile (under its tarp), ready (tarp off, arms clear). anchor: the stand's foot, frame px; world_x: its world x (game_campaign.end.gantry_x). px_per_m: frame px per metre at its depth. lamps: the floodlight's light on the missile and the tower's lamp, the frame's size: R the light, G / R a seeded value (0 .. 1) for its own timing; add it at night as the houses' lamps (never a glow). vents: frame px, for the view's steam particles: plume at the stand's foot (the launch's billow), valves up the tower by the missile. flight: the missile alone, tarp off, at its own frame (`at` frame px from the gantry frame's top-left, where it stands at ready); nozzle, middle (where it turns), nose: px in its own image."
+}
