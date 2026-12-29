@@ -1,0 +1,1278 @@
+{
+	"_note": "BS3: each creature drawn in ink from its picture in the game (from), through shaders/ui/bestiary_ink.gdshader (shader: the values used, per size). Tilt and blots are baked in. foot: the drawing's ground point in each png, px. Remade by art_src/bestiary/bs_bake.gd.",
+	"walker": {
+		"capture": "walker",
+		"part": "monsters",
+		"why_this_frame": "the head pushes forward clear of the shoulders, notched at the neck, one arm raised with its claws: in the shamble and hurt frames the head sinks into the shoulders",
+		"from": "rig walker.tscn, action lunge at 0.44 s, variation seed 3",
+		"seed": 11.0,
+		"tilt_deg": -2.2,
+		"files": {
+			"page": "walker.png",
+			"contents": "walker_contents.png",
+			"plate": "walker_plate.png",
+			"blank": "walker_blank.png"
+		},
+		"shader": {
+			"page": {
+				"seed": 11.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 2.6,
+				"blank": 0.0
+			},
+			"contents": {
+				"seed": 11.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.64666666666667,
+				"blank": 0.0
+			},
+			"plate": {
+				"seed": 11.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.6,
+				"blank": 0.0,
+				"deep_below": -1.0
+			},
+			"blank": {
+				"seed": 11.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.64666666666667,
+				"blank": 1.0
+			}
+		},
+		"page": {
+			"px": [
+				300.0,
+				300.0
+			],
+			"foot": [
+				155.2,
+				284.9
+			]
+		},
+		"contents": {
+			"px": [
+				76.0,
+				76.0
+			],
+			"foot": [
+				39.3,
+				72.2
+			]
+		},
+		"plate": {
+			"px": [
+				48.0,
+				48.0
+			],
+			"foot": [
+				24.8,
+				45.6
+			]
+		},
+		"blank": {
+			"px": [
+				76.0,
+				76.0
+			],
+			"foot": [
+				39.3,
+				72.2
+			]
+		}
+	},
+	"swarmer": {
+		"capture": "swarmer",
+		"part": "monsters",
+		"why_this_frame": "limbs splayed and the back spines up: a lean runner's legs and spines stand apart from the body (the run frames bunch them)",
+		"from": "rig swarmer.tscn, action lunge at 0.40 s, variation seed 5",
+		"seed": 23.0,
+		"tilt_deg": 1.4,
+		"files": {
+			"page": "swarmer.png",
+			"contents": "swarmer_contents.png",
+			"plate": "swarmer_plate.png",
+			"blank": "swarmer_blank.png"
+		},
+		"shader": {
+			"page": {
+				"seed": 23.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 2.6,
+				"blank": 0.0
+			},
+			"contents": {
+				"seed": 23.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.64666666666667,
+				"blank": 0.0
+			},
+			"plate": {
+				"seed": 23.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.6,
+				"blank": 0.0,
+				"deep_below": -1.0
+			},
+			"blank": {
+				"seed": 23.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.64666666666667,
+				"blank": 1.0
+			}
+		},
+		"page": {
+			"px": [
+				300.0,
+				300.0
+			],
+			"foot": [
+				146.7,
+				285.0
+			]
+		},
+		"contents": {
+			"px": [
+				76.0,
+				76.0
+			],
+			"foot": [
+				37.2,
+				72.2
+			]
+		},
+		"plate": {
+			"px": [
+				48.0,
+				48.0
+			],
+			"foot": [
+				23.5,
+				45.6
+			]
+		},
+		"blank": {
+			"px": [
+				76.0,
+				76.0
+			],
+			"foot": [
+				37.2,
+				72.2
+			]
+		}
+	},
+	"brute": {
+		"capture": "brute",
+		"part": "monsters",
+		"why_this_frame": "mid-stride in its walk, its big arm knuckling forward to the ground: its head stands clear at the front and its stance is wide (in its smash the head sinks into its shoulders and its legs stand one behind the other)",
+		"from": "rig brute.tscn, action trudge at 1.00 s, variation seed 7",
+		"seed": 37.0,
+		"tilt_deg": -0.6,
+		"files": {
+			"page": "brute.png",
+			"contents": "brute_contents.png",
+			"plate": "brute_plate.png",
+			"blank": "brute_blank.png"
+		},
+		"shader": {
+			"page": {
+				"seed": 37.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 2.6,
+				"blank": 0.0
+			},
+			"contents": {
+				"seed": 37.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.64666666666667,
+				"blank": 0.0
+			},
+			"plate": {
+				"seed": 37.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.6,
+				"blank": 0.0,
+				"deep_below": -1.0
+			},
+			"blank": {
+				"seed": 37.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.64666666666667,
+				"blank": 1.0
+			}
+		},
+		"page": {
+			"px": [
+				300.0,
+				300.0
+			],
+			"foot": [
+				151.4,
+				285.0
+			]
+		},
+		"contents": {
+			"px": [
+				76.0,
+				76.0
+			],
+			"foot": [
+				38.4,
+				72.2
+			]
+		},
+		"plate": {
+			"px": [
+				48.0,
+				48.0
+			],
+			"foot": [
+				24.2,
+				45.6
+			]
+		},
+		"blank": {
+			"px": [
+				76.0,
+				76.0
+			],
+			"foot": [
+				38.4,
+				72.2
+			]
+		}
+	},
+	"tentacle": {
+		"capture": "tentacle",
+		"part": "monsters",
+		"why_this_frame": "the lunge reared and bent back over its root, its tip curled: the strike lies flat on the ground, too like the grabber",
+		"from": "the Murk lab: an attack tentacle from its event (lunge, at the nearest Warden), drawn back to lash",
+		"seed": 41.0,
+		"tilt_deg": 2.6,
+		"files": {
+			"page": "tentacle.png",
+			"contents": "tentacle_contents.png",
+			"plate": "tentacle_plate.png",
+			"blank": "tentacle_blank.png"
+		},
+		"shader": {
+			"page": {
+				"seed": 41.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 2.6,
+				"blank": 0.0
+			},
+			"contents": {
+				"seed": 41.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.64666666666667,
+				"blank": 0.0
+			},
+			"plate": {
+				"seed": 41.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.6,
+				"blank": 0.0,
+				"deep_below": -1.0
+			},
+			"blank": {
+				"seed": 41.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.64666666666667,
+				"blank": 1.0
+			}
+		},
+		"page": {
+			"px": [
+				300.0,
+				300.0
+			],
+			"foot": [
+				143.9,
+				284.9
+			]
+		},
+		"contents": {
+			"px": [
+				76.0,
+				76.0
+			],
+			"foot": [
+				36.5,
+				72.2
+			]
+		},
+		"plate": {
+			"px": [
+				48.0,
+				48.0
+			],
+			"foot": [
+				23.0,
+				45.6
+			]
+		},
+		"blank": {
+			"px": [
+				76.0,
+				76.0
+			],
+			"foot": [
+				36.5,
+				72.2
+			]
+		}
+	},
+	"slammer": {
+		"capture": "slammer",
+		"part": "monsters",
+		"why_this_frame": "reared up whole as a twisted column, before the strike: once down it lies as a long heap",
+		"from": "the Murk lab: a slammer from its event (slam, Murk lab's dev trigger), reared up whole before its strike",
+		"seed": 53.0,
+		"tilt_deg": -1.5,
+		"files": {
+			"page": "slammer.png",
+			"contents": "slammer_contents.png",
+			"plate": "slammer_plate.png",
+			"blank": "slammer_blank.png"
+		},
+		"shader": {
+			"page": {
+				"seed": 53.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 2.6,
+				"blank": 0.0
+			},
+			"contents": {
+				"seed": 53.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.64666666666667,
+				"blank": 0.0
+			},
+			"plate": {
+				"seed": 53.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.6,
+				"blank": 0.0,
+				"deep_below": -1.0
+			},
+			"blank": {
+				"seed": 53.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.64666666666667,
+				"blank": 1.0
+			}
+		},
+		"page": {
+			"px": [
+				300.0,
+				300.0
+			],
+			"foot": [
+				153.5,
+				285.0
+			]
+		},
+		"contents": {
+			"px": [
+				76.0,
+				76.0
+			],
+			"foot": [
+				38.9,
+				72.2
+			]
+		},
+		"plate": {
+			"px": [
+				48.0,
+				48.0
+			],
+			"foot": [
+				24.6,
+				45.6
+			]
+		},
+		"blank": {
+			"px": [
+				76.0,
+				76.0
+			],
+			"foot": [
+				38.9,
+				72.2
+			]
+		}
+	},
+	"grabber": {
+		"capture": "grabber",
+		"part": "monsters",
+		"why_this_frame": "the moment it latches, its tip curled up off the road where the leg is (the soldier left out), framed on its hooked end: lying flat it is a sliver, and its hook is a hair-thin curl in its game view",
+		"from": "the Murk lab: a road grabber from its event (grab), the moment it latches: its tip curled up round the leg it takes (the soldier left out)",
+		"seed": 67.0,
+		"tilt_deg": 0.5,
+		"files": {
+			"page": "grabber.png",
+			"contents": "grabber_contents.png",
+			"plate": "grabber_plate.png",
+			"blank": "grabber_blank.png"
+		},
+		"shader": {
+			"page": {
+				"seed": 67.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 2.6,
+				"blank": 0.0
+			},
+			"contents": {
+				"seed": 67.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.64666666666667,
+				"blank": 0.0
+			},
+			"plate": {
+				"seed": 67.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.6,
+				"blank": 0.0,
+				"deep_below": -1.0
+			},
+			"blank": {
+				"seed": 67.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.64666666666667,
+				"blank": 1.0
+			}
+		},
+		"page": {
+			"px": [
+				300.0,
+				300.0
+			],
+			"foot": [
+				149.6,
+				285.0
+			]
+		},
+		"contents": {
+			"px": [
+				76.0,
+				76.0
+			],
+			"foot": [
+				37.9,
+				72.2
+			]
+		},
+		"plate": {
+			"px": [
+				48.0,
+				48.0
+			],
+			"foot": [
+				23.9,
+				45.6
+			]
+		},
+		"blank": {
+			"px": [
+				76.0,
+				76.0
+			],
+			"foot": [
+				37.9,
+				72.2
+			]
+		}
+	},
+	"disc": {
+		"capture": "small_disc",
+		"part": "structures",
+		"why_this_frame": "mid-roll, its swirl of ridges round the hub: a ball reads as a ball",
+		"from": "the Murk lab: a disc rolled by its event (disc, Murk lab's D key), mid-roll",
+		"seed": 71.0,
+		"tilt_deg": -2.8,
+		"files": {
+			"page": "disc.png",
+			"contents": "disc_contents.png",
+			"plate": "disc_plate.png",
+			"blank": "disc_blank.png"
+		},
+		"shader": {
+			"page": {
+				"seed": 71.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 2.6,
+				"blank": 0.0
+			},
+			"contents": {
+				"seed": 71.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.64666666666667,
+				"blank": 0.0
+			},
+			"plate": {
+				"seed": 71.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.6,
+				"blank": 0.0,
+				"deep_below": -1.0
+			},
+			"blank": {
+				"seed": 71.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.64666666666667,
+				"blank": 1.0
+			}
+		},
+		"page": {
+			"px": [
+				300.0,
+				300.0
+			],
+			"foot": [
+				156.6,
+				284.8
+			]
+		},
+		"contents": {
+			"px": [
+				76.0,
+				76.0
+			],
+			"foot": [
+				39.7,
+				72.2
+			]
+		},
+		"plate": {
+			"px": [
+				48.0,
+				48.0
+			],
+			"foot": [
+				25.1,
+				45.6
+			]
+		},
+		"blank": {
+			"px": [
+				76.0,
+				76.0
+			],
+			"foot": [
+				39.7,
+				72.2
+			]
+		}
+	},
+	"cone": {
+		"capture": "plated_cone",
+		"part": "structures",
+		"why_this_frame": "standing, its ring of spikes round the foot apart from the plated peak",
+		"from": "the Murk lab: a plated cone rooted by its event (cone, Murk lab's E key), standing, 4 s after",
+		"seed": 83.0,
+		"tilt_deg": 1.9,
+		"files": {
+			"page": "cone.png",
+			"contents": "cone_contents.png",
+			"plate": "cone_plate.png",
+			"blank": "cone_blank.png"
+		},
+		"shader": {
+			"page": {
+				"seed": 83.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 2.6,
+				"blank": 0.0
+			},
+			"contents": {
+				"seed": 83.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.64666666666667,
+				"blank": 0.0
+			},
+			"plate": {
+				"seed": 83.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.6,
+				"blank": 0.0,
+				"deep_below": -1.0
+			},
+			"blank": {
+				"seed": 83.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.64666666666667,
+				"blank": 1.0
+			}
+		},
+		"page": {
+			"px": [
+				300.0,
+				300.0
+			],
+			"foot": [
+				146.9,
+				284.9
+			]
+		},
+		"contents": {
+			"px": [
+				76.0,
+				76.0
+			],
+			"foot": [
+				37.2,
+				72.2
+			]
+		},
+		"plate": {
+			"px": [
+				48.0,
+				48.0
+			],
+			"foot": [
+				23.5,
+				45.6
+			]
+		},
+		"blank": {
+			"px": [
+				76.0,
+				76.0
+			],
+			"foot": [
+				37.2,
+				72.2
+			]
+		}
+	},
+	"mound": {
+		"capture": "rooted_mound",
+		"part": "structures",
+		"why_this_frame": "the tentacle kind with its whip raised and its roots out sideways: the lobber is a plain heap",
+		"from": "the Murk lab: a tentacle mound rooted by its event (mound, Murk lab's Q key), 4 s after",
+		"seed": 97.0,
+		"tilt_deg": -1.0,
+		"files": {
+			"page": "mound.png",
+			"contents": "mound_contents.png",
+			"plate": "mound_plate.png",
+			"blank": "mound_blank.png"
+		},
+		"shader": {
+			"page": {
+				"seed": 97.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 2.6,
+				"blank": 0.0
+			},
+			"contents": {
+				"seed": 97.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.64666666666667,
+				"blank": 0.0
+			},
+			"plate": {
+				"seed": 97.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.6,
+				"blank": 0.0,
+				"deep_below": -1.0
+			},
+			"blank": {
+				"seed": 97.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.64666666666667,
+				"blank": 1.0
+			}
+		},
+		"page": {
+			"px": [
+				300.0,
+				300.0
+			],
+			"foot": [
+				152.2,
+				285.0
+			]
+		},
+		"contents": {
+			"px": [
+				76.0,
+				76.0
+			],
+			"foot": [
+				38.6,
+				72.2
+			]
+		},
+		"plate": {
+			"px": [
+				48.0,
+				48.0
+			],
+			"foot": [
+				24.4,
+				45.6
+			]
+		},
+		"blank": {
+			"px": [
+				76.0,
+				76.0
+			],
+			"foot": [
+				38.6,
+				72.2
+			]
+		}
+	},
+	"mound_wall": {
+		"capture": "mound_wall",
+		"part": "structures",
+		"why_this_frame": "woken and standing: three spiral posts with the woven strands between them",
+		"from": "the Murk lab: a mound wall stood and woken by its event (mound_wall, Shift+W), standing",
+		"seed": 101.0,
+		"tilt_deg": 0.9,
+		"files": {
+			"page": "mound_wall.png",
+			"contents": "mound_wall_contents.png",
+			"plate": "mound_wall_plate.png",
+			"blank": "mound_wall_blank.png"
+		},
+		"shader": {
+			"page": {
+				"seed": 101.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 2.6,
+				"blank": 0.0
+			},
+			"contents": {
+				"seed": 101.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.64666666666667,
+				"blank": 0.0
+			},
+			"plate": {
+				"seed": 101.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.6,
+				"blank": 0.0,
+				"deep_below": -1.0
+			},
+			"blank": {
+				"seed": 101.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.64666666666667,
+				"blank": 1.0
+			}
+		},
+		"page": {
+			"px": [
+				300.0,
+				300.0
+			],
+			"foot": [
+				147.9,
+				285.0
+			]
+		},
+		"contents": {
+			"px": [
+				76.0,
+				76.0
+			],
+			"foot": [
+				37.5,
+				72.2
+			]
+		},
+		"plate": {
+			"px": [
+				48.0,
+				48.0
+			],
+			"foot": [
+				23.7,
+				45.6
+			]
+		},
+		"blank": {
+			"px": [
+				76.0,
+				76.0
+			],
+			"foot": [
+				37.5,
+				72.2
+			]
+		}
+	},
+	"spire": {
+		"capture": "spire",
+		"part": "bosses",
+		"why_this_frame": "risen and fighting: the twisted tower with its hooked top over its foot",
+		"from": "the Murk lab: the Spire woken through its event (boss, Murk lab's B key), risen and fighting",
+		"seed": 113.0,
+		"tilt_deg": -2.5,
+		"files": {
+			"page": "spire.png",
+			"contents": "spire_contents.png",
+			"plate": "spire_plate.png",
+			"blank": "spire_blank.png"
+		},
+		"shader": {
+			"page": {
+				"seed": 113.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 2.6,
+				"blank": 0.0
+			},
+			"contents": {
+				"seed": 113.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.64666666666667,
+				"blank": 0.0
+			},
+			"plate": {
+				"seed": 113.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.6,
+				"blank": 0.0,
+				"deep_below": -1.0
+			},
+			"blank": {
+				"seed": 113.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.64666666666667,
+				"blank": 1.0
+			}
+		},
+		"page": {
+			"px": [
+				300.0,
+				300.0
+			],
+			"foot": [
+				155.9,
+				284.9
+			]
+		},
+		"contents": {
+			"px": [
+				76.0,
+				76.0
+			],
+			"foot": [
+				39.5,
+				72.2
+			]
+		},
+		"plate": {
+			"px": [
+				48.0,
+				48.0
+			],
+			"foot": [
+				24.9,
+				45.6
+			]
+		},
+		"blank": {
+			"px": [
+				76.0,
+				76.0
+			],
+			"foot": [
+				39.5,
+				72.2
+			]
+		}
+	},
+	"disks": {
+		"capture": "disks",
+		"part": "bosses",
+		"why_this_frame": "risen and fighting: the half-sunk fan with its teeth out round its rim",
+		"from": "the Murk lab: the Disks woken through its event (boss2, Murk lab's Shift+B), risen and fighting",
+		"seed": 127.0,
+		"tilt_deg": 2.2,
+		"files": {
+			"page": "disks.png",
+			"contents": "disks_contents.png",
+			"plate": "disks_plate.png",
+			"blank": "disks_blank.png"
+		},
+		"shader": {
+			"page": {
+				"seed": 127.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 2.6,
+				"blank": 0.0
+			},
+			"contents": {
+				"seed": 127.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.64666666666667,
+				"blank": 0.0
+			},
+			"plate": {
+				"seed": 127.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.6,
+				"blank": 0.0,
+				"deep_below": -1.0
+			},
+			"blank": {
+				"seed": 127.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.64666666666667,
+				"blank": 1.0
+			}
+		},
+		"page": {
+			"px": [
+				300.0,
+				300.0
+			],
+			"foot": [
+				146.5,
+				284.9
+			]
+		},
+		"contents": {
+			"px": [
+				76.0,
+				76.0
+			],
+			"foot": [
+				37.1,
+				72.2
+			]
+		},
+		"plate": {
+			"px": [
+				48.0,
+				48.0
+			],
+			"foot": [
+				23.4,
+				45.6
+			]
+		},
+		"blank": {
+			"px": [
+				76.0,
+				76.0
+			],
+			"foot": [
+				37.1,
+				72.2
+			]
+		}
+	},
+	"mouth": {
+		"capture": "mouth",
+		"part": "bosses",
+		"why_this_frame": "risen and fighting: the maw in its ring of tentacles in front of its body",
+		"from": "the Murk lab: the Mouth woken through its event (mouth), risen and fighting",
+		"seed": 131.0,
+		"tilt_deg": -0.2,
+		"files": {
+			"page": "mouth.png",
+			"contents": "mouth_contents.png",
+			"plate": "mouth_plate.png",
+			"blank": "mouth_blank.png"
+		},
+		"shader": {
+			"page": {
+				"seed": 131.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 2.6,
+				"blank": 0.0
+			},
+			"contents": {
+				"seed": 131.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.64666666666667,
+				"blank": 0.0
+			},
+			"plate": {
+				"seed": 131.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.6,
+				"blank": 0.0,
+				"deep_below": -1.0
+			},
+			"blank": {
+				"seed": 131.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.64666666666667,
+				"blank": 1.0
+			}
+		},
+		"page": {
+			"px": [
+				300.0,
+				300.0
+			],
+			"foot": [
+				150.3,
+				285.0
+			]
+		},
+		"contents": {
+			"px": [
+				76.0,
+				76.0
+			],
+			"foot": [
+				38.1,
+				72.2
+			]
+		},
+		"plate": {
+			"px": [
+				48.0,
+				48.0
+			],
+			"foot": [
+				24.1,
+				45.6
+			]
+		},
+		"blank": {
+			"px": [
+				76.0,
+				76.0
+			],
+			"foot": [
+				38.1,
+				72.2
+			]
+		}
+	},
+	"spiker": {
+		"capture": "spiker",
+		"part": "bosses",
+		"why_this_frame": "winding up its pile volley, its widest: its view grows its two side cones almost flat out from the main cone's foot, so they never stand as three separate peaks",
+		"from": "the Murk lab: the Spiker woken through its event (spiker, Murk lab's Alt+B), winding up its pile volley",
+		"seed": 149.0,
+		"tilt_deg": 1.1,
+		"files": {
+			"page": "spiker.png",
+			"contents": "spiker_contents.png",
+			"plate": "spiker_plate.png",
+			"blank": "spiker_blank.png"
+		},
+		"shader": {
+			"page": {
+				"seed": 149.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 2.6,
+				"blank": 0.0
+			},
+			"contents": {
+				"seed": 149.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.64666666666667,
+				"blank": 0.0
+			},
+			"plate": {
+				"seed": 149.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.6,
+				"blank": 0.0,
+				"deep_below": -1.0
+			},
+			"blank": {
+				"seed": 149.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.64666666666667,
+				"blank": 1.0
+			}
+		},
+		"page": {
+			"px": [
+				300.0,
+				300.0
+			],
+			"foot": [
+				148.1,
+				285.0
+			]
+		},
+		"contents": {
+			"px": [
+				76.0,
+				76.0
+			],
+			"foot": [
+				37.5,
+				72.2
+			]
+		},
+		"plate": {
+			"px": [
+				48.0,
+				48.0
+			],
+			"foot": [
+				23.7,
+				45.6
+			]
+		},
+		"blank": {
+			"px": [
+				76.0,
+				76.0
+			],
+			"foot": [
+				37.5,
+				72.2
+			]
+		}
+	},
+	"heart": {
+		"capture": "heart",
+		"part": "bosses",
+		"why_this_frame": "the fullest of its beat, its three lobes (its skirt sloped off where it runs flat into the mass): the only picture the game has of it",
+		"from": "the Murk lab: the Murk's heart at the end of the road (its own view, lane.heart.x), at the fullest of its beat",
+		"seed": 157.0,
+		"tilt_deg": -1.8,
+		"files": {
+			"page": "heart.png",
+			"contents": "heart_contents.png",
+			"plate": "heart_plate.png",
+			"blank": "heart_blank.png"
+		},
+		"shader": {
+			"page": {
+				"seed": 157.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 2.6,
+				"blank": 0.0
+			},
+			"contents": {
+				"seed": 157.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.64666666666667,
+				"blank": 0.0
+			},
+			"plate": {
+				"seed": 157.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.6,
+				"blank": 0.0,
+				"deep_below": -1.0
+			},
+			"blank": {
+				"seed": 157.0,
+				"hatch_px": 3.6,
+				"outline_lit_px": 1.0,
+				"outline_dark_px": 1.64666666666667,
+				"blank": 1.0
+			}
+		},
+		"page": {
+			"px": [
+				300.0,
+				300.0
+			],
+			"foot": [
+				152.0,
+				285.0
+			]
+		},
+		"contents": {
+			"px": [
+				76.0,
+				76.0
+			],
+			"foot": [
+				38.5,
+				72.2
+			]
+		},
+		"plate": {
+			"px": [
+				48.0,
+				48.0
+			],
+			"foot": [
+				24.3,
+				45.6
+			]
+		},
+		"blank": {
+			"px": [
+				76.0,
+				76.0
+			],
+			"foot": [
+				38.5,
+				72.2
+			]
+		}
+	}
+}

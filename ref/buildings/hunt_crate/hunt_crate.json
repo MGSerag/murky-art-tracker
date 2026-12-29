@@ -1,0 +1,60 @@
+{
+ "id": "hunt_crate",
+ "items": {
+  "manuals": "crate_manuals.png",
+  "scopes": "crate_scopes.png",
+  "boots": "crate_boots.png",
+  "engine": "crate_engine.png",
+  "barrel": "crate_barrel.png",
+  "charges": "crate_charges.png",
+  "slugs": "crate_slugs.png",
+  "vault": "crate_vault.png",
+  "lining": "crate_lining.png"
+ },
+ "frame_size": [
+  139,
+  81
+ ],
+ "anchor": [
+  69.0,
+  70.0
+ ],
+ "scale_px_per_m": 115.0,
+ "carry": [
+  69.0,
+  28.8
+ ],
+ "handles": [
+  [
+   8.0,
+   34.5
+  ],
+  [
+   130.0,
+   34.5
+  ]
+ ],
+ "centre_of_mass": [
+  69.0,
+  44.8
+ ],
+ "mass_kg": 30.0,
+ "tilt_deg": [
+  -6.0,
+  6.0
+ ],
+ "pile": {
+  "dx_px": 26.0,
+  "row": -1,
+  "note": "the pile stands this far right of the crate's foot, one row farther back",
+  "file": "art/buildings/ruins_pile/ruins_pile.json",
+  "variants": [
+   "idle",
+   "idle_b",
+   "idle_c"
+  ]
+ },
+ "facing": "none",
+ "treatment": "oil",
+ "note": "A PLACEHOLDER (overnight 2026-12-25, item 6): the hunt's item crate, one bake per hunt item with its map icon stencilled on its side, made by art_src/buildings/make_hunt_crate.py (the slot props' camera and treatment, side on, at the units' lane scale). Every crate fills the same frame. anchor: its foot's middle on the ground (frame px). carry: between the rope handles, where the carrier's hands hold it; handles: the two rope loops; centre_of_mass: where it hangs from (below carry, so it hangs and sways from the carry point). tilt_deg: the seeded lean of a crate lying on the ground. pile: one of the ruins pile's variants (seeded by the site) stands behind it: dx_px right of the crate's foot at the pile's own scale, row: rows from the crate's (-1, one farther back), so the crate reads as found half in its rubble. mass_kg: a placeholder for the carry's sway."
+}

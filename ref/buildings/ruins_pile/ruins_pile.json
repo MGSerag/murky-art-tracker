@@ -1,0 +1,60 @@
+{
+ "id": "ruins_pile",
+ "animations": {
+  "idle": {
+   "file": "idle.png",
+   "frame_size": [
+    448,
+    164
+   ],
+   "frames": 1,
+   "fps": 12,
+   "anchor": [
+    224.0,
+    124.0
+   ],
+   "loop": false,
+   "facing": "none",
+   "depth": "idle_depth.png",
+   "depth_scale": 0.5
+  },
+  "idle_b": {
+   "file": "idle_b.png",
+   "frame_size": [
+    448,
+    164
+   ],
+   "frames": 1,
+   "fps": 12,
+   "anchor": [
+    224.0,
+    124.0
+   ],
+   "loop": false,
+   "facing": "none",
+   "depth": "idle_b_depth.png",
+   "depth_scale": 0.5
+  },
+  "idle_c": {
+   "file": "idle_c.png",
+   "frame_size": [
+    448,
+    164
+   ],
+   "frames": 1,
+   "fps": 12,
+   "anchor": [
+    224.0,
+    124.0
+   ],
+   "loop": false,
+   "facing": "none",
+   "depth": "idle_c_depth.png",
+   "depth_scale": 0.5
+  }
+ },
+ "scale_px_per_m": 120.0,
+ "facing": "none",
+ "treatment": "oil",
+ "note": "A PLACEHOLDER (round 12, B2): the ruins pile on a free slot. Rendered by art_src/buildings/make_ruins_pile.py through make_slot_buildings.py's pipeline. idle, idle_b, ...: the variants; the game shows one per slot (RuinsPileView, every animation named idle or idle_*), each with the sorted stack that says 'build here'. anchor: the slot's foot line at its centre. depth: R is the foot of that pixel's surface, offset_px = (R - 128) * depth_scale below the anchor's foot line; alpha 0 means nothing."
+}

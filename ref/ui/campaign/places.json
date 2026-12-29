@@ -1,0 +1,630 @@
+{
+ "size": [
+  1920.0,
+  1080.0
+ ],
+ "option": "a",
+ "moments": {
+  "start": {
+   "cleared": [
+    "eden",
+    "manuals"
+   ],
+   "open": [
+    "spire"
+   ]
+  },
+  "mid": {
+   "cleared": [
+    "eden",
+    "manuals",
+    "spire",
+    "disks"
+   ],
+   "open": [
+    "scopes",
+    "boots",
+    "engine",
+    "barrel",
+    "mouth"
+   ]
+  }
+ },
+ "regions": "regions.png",
+ "places": [
+  {
+   "id": "eden",
+   "kind": "eden",
+   "region": 0.0,
+   "centre": [
+    218.5,
+    490.5
+   ],
+   "rect": [
+    109.0,
+    434.0,
+    219.0,
+    113.0
+   ],
+   "foot": [
+    215.0,
+    545.0
+   ],
+   "name_band": [
+    115.0,
+    549.0,
+    200.0,
+    34.0
+   ],
+   "sprite": "landmarks/eden.png",
+   "sprite_scale": 1.0,
+   "sprite_anchor": [
+    106.0,
+    111.0
+   ]
+  },
+  {
+   "id": "manuals",
+   "kind": "hunt",
+   "region": 1.0,
+   "centre": [
+    349.0,
+    788.5
+   ],
+   "rect": [
+    309.0,
+    771.0,
+    80.0,
+    35.0
+   ],
+   "foot": [
+    345.0,
+    800.0
+   ],
+   "name_band": [
+    245.0,
+    808.0,
+    200.0,
+    34.0
+   ],
+   "sprite": "landmarks/manuals.png",
+   "sprite_scale": 1.0,
+   "sprite_anchor": [
+    36.0,
+    29.0
+   ],
+   "from": "eden"
+  },
+  {
+   "id": "spire",
+   "kind": "town",
+   "region": 2.0,
+   "centre": [
+    521.5,
+    420.5
+   ],
+   "rect": [
+    441.0,
+    369.0,
+    161.0,
+    103.0
+   ],
+   "foot": [
+    520.0,
+    470.0
+   ],
+   "name_band": [
+    420.0,
+    474.0,
+    200.0,
+    34.0
+   ],
+   "sprite": "landmarks/spire.png",
+   "sprite_scale": 1.0,
+   "sprite_anchor": [
+    79.0,
+    101.0
+   ],
+   "sign": {
+    "sprite": "landmarks/mark_spire.png",
+    "sprite_scale": 1.0,
+    "sprite_anchor": [
+     23.0,
+     78.0
+    ],
+    "foot": [
+     640.0,
+     492.0
+    ],
+    "rect": [
+     617.0,
+     414.0,
+     47.0,
+     84.0
+    ],
+    "beaten_tint": "#7b7a83"
+   }
+  },
+  {
+   "id": "scopes",
+   "kind": "hunt",
+   "region": 3.0,
+   "centre": [
+    610.5,
+    234.0
+   ],
+   "rect": [
+    571.0,
+    217.0,
+    79.0,
+    34.0
+   ],
+   "foot": [
+    610.0,
+    245.0
+   ],
+   "name_band": [
+    510.0,
+    253.0,
+    200.0,
+    34.0
+   ],
+   "sprite": "landmarks/scopes.png",
+   "sprite_scale": 1.0,
+   "sprite_anchor": [
+    39.0,
+    28.0
+   ],
+   "from": "spire"
+  },
+  {
+   "id": "boots",
+   "kind": "hunt",
+   "region": 4.0,
+   "centre": [
+    656.5,
+    818.5
+   ],
+   "rect": [
+    616.0,
+    803.0,
+    81.0,
+    31.0
+   ],
+   "foot": [
+    660.0,
+    830.0
+   ],
+   "name_band": [
+    560.0,
+    836.0,
+    200.0,
+    34.0
+   ],
+   "sprite": "landmarks/boots.png",
+   "sprite_scale": 1.0,
+   "sprite_anchor": [
+    44.0,
+    27.0
+   ],
+   "from": "spire"
+  },
+  {
+   "id": "disks",
+   "kind": "town",
+   "region": 5.0,
+   "centre": [
+    830.5,
+    566.0
+   ],
+   "rect": [
+    742.0,
+    521.0,
+    177.0,
+    90.0
+   ],
+   "foot": [
+    830.0,
+    610.0
+   ],
+   "name_band": [
+    730.0,
+    613.0,
+    200.0,
+    34.0
+   ],
+   "sprite": "landmarks/disks.png",
+   "sprite_scale": 1.0,
+   "sprite_anchor": [
+    88.0,
+    89.0
+   ],
+   "sign": {
+    "sprite": "landmarks/mark_disks.png",
+    "sprite_scale": 1.0,
+    "sprite_anchor": [
+     43.0,
+     57.0
+    ],
+    "foot": [
+     950.0,
+     632.0
+    ],
+    "rect": [
+     907.0,
+     575.0,
+     87.0,
+     67.0
+    ],
+    "beaten_tint": "#7b7a83"
+   }
+  },
+  {
+   "id": "engine",
+   "kind": "hunt",
+   "region": 6.0,
+   "centre": [
+    933.5,
+    239.0
+   ],
+   "rect": [
+    895.0,
+    217.0,
+    77.0,
+    44.0
+   ],
+   "foot": [
+    935.0,
+    255.0
+   ],
+   "name_band": [
+    835.0,
+    263.0,
+    200.0,
+    34.0
+   ],
+   "sprite": "landmarks/engine.png",
+   "sprite_scale": 1.0,
+   "sprite_anchor": [
+    40.0,
+    38.0
+   ],
+   "from": "disks"
+  },
+  {
+   "id": "barrel",
+   "kind": "hunt",
+   "region": 7.0,
+   "centre": [
+    999.0,
+    816.5
+   ],
+   "rect": [
+    959.0,
+    783.0,
+    80.0,
+    67.0
+   ],
+   "foot": [
+    1000.0,
+    845.0
+   ],
+   "name_band": [
+    900.0,
+    852.0,
+    200.0,
+    34.0
+   ],
+   "sprite": "landmarks/barrel.png",
+   "sprite_scale": 1.0,
+   "sprite_anchor": [
+    41.0,
+    62.0
+   ],
+   "from": "disks"
+  },
+  {
+   "id": "mouth",
+   "kind": "town",
+   "region": 8.0,
+   "centre": [
+    1136.0,
+    408.5
+   ],
+   "rect": [
+    1052.0,
+    357.0,
+    168.0,
+    103.0
+   ],
+   "foot": [
+    1140.0,
+    450.0
+   ],
+   "name_band": [
+    1040.0,
+    462.0,
+    200.0,
+    34.0
+   ],
+   "sprite": "landmarks/mouth.png",
+   "sprite_scale": 1.0,
+   "sprite_anchor": [
+    88.0,
+    93.0
+   ],
+   "sign": {
+    "sprite": "landmarks/mark_mouth.png",
+    "sprite_scale": 1.0,
+    "sprite_anchor": [
+     40.0,
+     29.0
+    ],
+    "foot": [
+     1260.0,
+     472.0
+    ],
+    "rect": [
+     1220.0,
+     443.0,
+     82.0,
+     38.0
+    ],
+    "beaten_tint": "#7b7a83"
+   }
+  },
+  {
+   "id": "charges",
+   "kind": "hunt",
+   "region": 9.0,
+   "centre": [
+    1289.0,
+    219.0
+   ],
+   "rect": [
+    1249.0,
+    183.0,
+    80.0,
+    72.0
+   ],
+   "foot": [
+    1290.0,
+    245.0
+   ],
+   "name_band": [
+    1190.0,
+    257.0,
+    200.0,
+    34.0
+   ],
+   "sprite": "landmarks/charges.png",
+   "sprite_scale": 1.0,
+   "sprite_anchor": [
+    41.0,
+    62.0
+   ],
+   "from": "mouth"
+  },
+  {
+   "id": "slugs",
+   "kind": "hunt",
+   "region": 10.0,
+   "centre": [
+    1254.5,
+    828.5
+   ],
+   "rect": [
+    1216.0,
+    812.0,
+    77.0,
+    33.0
+   ],
+   "foot": [
+    1255.0,
+    840.0
+   ],
+   "name_band": [
+    1155.0,
+    847.0,
+    200.0,
+    34.0
+   ],
+   "sprite": "landmarks/slugs.png",
+   "sprite_scale": 1.0,
+   "sprite_anchor": [
+    39.0,
+    28.0
+   ],
+   "from": "mouth"
+  },
+  {
+   "id": "spiker",
+   "kind": "town",
+   "region": 11.0,
+   "centre": [
+    1440.0,
+    587.5
+   ],
+   "rect": [
+    1352.0,
+    534.0,
+    176.0,
+    107.0
+   ],
+   "foot": [
+    1440.0,
+    625.0
+   ],
+   "name_band": [
+    1340.0,
+    643.0,
+    200.0,
+    34.0
+   ],
+   "sprite": "landmarks/spiker.png",
+   "sprite_scale": 1.0,
+   "sprite_anchor": [
+    88.0,
+    91.0
+   ],
+   "sign": {
+    "sprite": "landmarks/mark_spiker.png",
+    "sprite_scale": 1.0,
+    "sprite_anchor": [
+     36.0,
+     50.0
+    ],
+    "foot": [
+     1560.0,
+     647.0
+    ],
+    "rect": [
+     1524.0,
+     597.0,
+     69.0,
+     58.0
+    ],
+    "beaten_tint": "#7b7a83"
+   }
+  },
+  {
+   "id": "vault",
+   "kind": "hunt",
+   "region": 12.0,
+   "centre": [
+    1575.0,
+    243.0
+   ],
+   "rect": [
+    1532.0,
+    209.0,
+    86.0,
+    68.0
+   ],
+   "foot": [
+    1575.0,
+    270.0
+   ],
+   "name_band": [
+    1475.0,
+    279.0,
+    200.0,
+    34.0
+   ],
+   "sprite": "landmarks/vault.png",
+   "sprite_scale": 1.0,
+   "sprite_anchor": [
+    43.0,
+    61.0
+   ],
+   "from": "spiker"
+  },
+  {
+   "id": "lining",
+   "kind": "hunt",
+   "region": 13.0,
+   "centre": [
+    1640.5,
+    820.0
+   ],
+   "rect": [
+    1603.0,
+    793.0,
+    75.0,
+    54.0
+   ],
+   "foot": [
+    1640.0,
+    840.0
+   ],
+   "name_band": [
+    1540.0,
+    849.0,
+    200.0,
+    34.0
+   ],
+   "sprite": "landmarks/lining.png",
+   "sprite_scale": 1.0,
+   "sprite_anchor": [
+    37.0,
+    47.0
+   ],
+   "from": "spiker"
+  },
+  {
+   "id": "heart_boss",
+   "kind": "heart",
+   "region": 14.0,
+   "centre": [
+    1739.0,
+    439.5
+   ],
+   "rect": [
+    1680.0,
+    395.0,
+    118.0,
+    89.0
+   ],
+   "foot": [
+    1735.0,
+    470.0
+   ],
+   "name_band": [
+    1635.0,
+    486.0,
+    200.0,
+    34.0
+   ],
+   "sprite": "landmarks/heart_boss.png",
+   "sprite_scale": 1.0,
+   "sprite_anchor": [
+    55.0,
+    75.0
+   ]
+  }
+ ],
+ "stretches": [
+  [
+   0.0,
+   3.0,
+   "spire"
+  ],
+  [
+   3.0,
+   7.0,
+   "disks"
+  ],
+  [
+   7.0,
+   11.0,
+   "mouth"
+  ],
+  [
+   11.0,
+   15.0,
+   "spiker"
+  ],
+  [
+   15.0,
+   19.0,
+   "heart_boss"
+  ]
+ ],
+ "regions_index": {
+  "0": "eden",
+  "1": "manuals",
+  "10": "slugs",
+  "11": "spiker",
+  "12": "vault",
+  "13": "lining",
+  "14": "heart_boss",
+  "2": "spire",
+  "3": "scopes",
+  "4": "boots",
+  "5": "disks",
+  "6": "engine",
+  "7": "barrel",
+  "8": "mouth",
+  "9": "charges"
+ }
+}

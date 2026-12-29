@@ -1,0 +1,1469 @@
+{
+ "id": "eden_places",
+ "places": [
+  {
+   "id": 1,
+   "layer": "mid",
+   "parallax": 0.55,
+   "at": [
+    592,
+    418
+   ],
+   "size": [
+    338,
+    606
+   ],
+   "px_per_m": 27.42,
+   "lot": {
+    "file": "p1_lot.png",
+    "box": [
+     67,
+     460,
+     224,
+     132
+    ]
+   },
+   "terrace": [
+    67,
+    500,
+    224,
+    92
+   ],
+   "kinds": {
+    "house": {
+     "building": {
+      "file": "p1_house_building.png",
+      "box": [
+       53,
+       241,
+       273,
+       267
+      ]
+     },
+     "idle": {
+      "file": "p1_house_idle.png",
+      "box": [
+       75,
+       182,
+       227,
+       347
+      ],
+      "smoke": [],
+      "lamps": "p1_house_lamps.png"
+     }
+    },
+    "farm": {
+     "building": {
+      "file": "p1_farm_building.png",
+      "box": [
+       120,
+       414,
+       171,
+       94
+      ]
+     },
+     "idle": {
+      "file": "p1_farm_idle.png",
+      "box": [
+       90,
+       389,
+       194,
+       162
+      ]
+     }
+    },
+    "mill": {
+     "building": {
+      "file": "p1_mill_building.png",
+      "box": [
+       57,
+       150,
+       212,
+       357
+      ]
+     },
+     "idle": {
+      "file": "p1_mill_idle.png",
+      "box": [
+       57,
+       149,
+       212,
+       353
+      ],
+      "smoke": [
+       [
+        111.9,
+        278.7,
+        0.908
+       ]
+      ],
+      "lamps": "p1_mill_lamps.png"
+     }
+    },
+    "foundry": {
+     "building": {
+      "file": "p1_foundry_building.png",
+      "box": [
+       107,
+       294,
+       192,
+       213
+      ]
+     },
+     "idle": {
+      "file": "p1_foundry_idle.png",
+      "box": [
+       104,
+       87,
+       190,
+       441
+      ],
+      "smoke": [
+       [
+        125.5,
+        81.2,
+        0.908
+       ]
+      ],
+      "lamps": "p1_foundry_lamps.png"
+     }
+    },
+    "barracks": {
+     "building": {
+      "file": "p1_barracks_building.png",
+      "box": [
+       145,
+       19,
+       165,
+       488
+      ]
+     },
+     "idle": {
+      "file": "p1_barracks_idle.png",
+      "box": [
+       36,
+       12,
+       266,
+       513
+      ],
+      "smoke": [],
+      "lamps": "p1_barracks_lamps.png"
+     }
+    },
+    "gunsmith": {
+     "building": {
+      "file": "p1_gunsmith_building.png",
+      "box": [
+       61,
+       245,
+       220,
+       262
+      ]
+     },
+     "idle": {
+      "file": "p1_gunsmith_idle.png",
+      "box": [
+       82,
+       166,
+       178,
+       337
+      ],
+      "smoke": [],
+      "lamps": "p1_gunsmith_lamps.png"
+     }
+    },
+    "eden_workshop": {
+     "building": {
+      "file": "p1_eden_workshop_building.png",
+      "box": [
+       65,
+       217,
+       229,
+       291
+      ]
+     },
+     "idle": {
+      "file": "p1_eden_workshop_idle.png",
+      "box": [
+       82,
+       214,
+       216,
+       293
+      ],
+      "smoke": [],
+      "lamps": "p1_eden_workshop_lamps.png"
+     }
+    },
+    "builders_yard": {
+     "building": {
+      "file": "p1_builders_yard_building.png",
+      "box": [
+       61,
+       246,
+       158,
+       257
+      ]
+     },
+     "idle": {
+      "file": "p1_builders_yard_idle.png",
+      "box": [
+       80,
+       151,
+       208,
+       357
+      ],
+      "smoke": [
+       [
+        132.0,
+        290.7,
+        0.903
+       ]
+      ],
+      "lamps": "p1_builders_yard_lamps.png"
+     }
+    },
+    "infirmary": {
+     "building": {
+      "file": "p1_infirmary_building.png",
+      "box": [
+       54,
+       153,
+       265,
+       356
+      ]
+     },
+     "idle": {
+      "file": "p1_infirmary_idle.png",
+      "box": [
+       79,
+       106,
+       221,
+       402
+      ],
+      "smoke": [],
+      "lamps": "p1_infirmary_lamps.png"
+     }
+    }
+   },
+   "tier2": {
+    "at": [
+     634,
+     502
+    ],
+    "size": [
+     296,
+     522
+    ],
+    "variant": "a",
+    "house": {
+     "building": {
+      "file": "p1_house2_building.png",
+      "box": [
+       11,
+       103,
+       260,
+       343
+      ]
+     },
+     "idle": {
+      "file": "p1_house2_idle.png",
+      "box": [
+       33,
+       11,
+       227,
+       434
+      ],
+      "smoke": [],
+      "lamps": "p1_house2_lamps.png"
+     }
+    }
+   }
+  },
+  {
+   "id": 2,
+   "layer": "far",
+   "parallax": 0.25,
+   "at": [
+    1514,
+    318
+   ],
+   "size": [
+    226,
+    426
+   ],
+   "px_per_m": 15.42,
+   "lot": {
+    "file": "p2_lot.png",
+    "box": [
+     20,
+     332,
+     176,
+     82
+    ]
+   },
+   "terrace": [
+    20,
+    360,
+    176,
+    54
+   ],
+   "kinds": {
+    "house": {
+     "building": {
+      "file": "p2_house_building.png",
+      "box": [
+       19,
+       183,
+       190,
+       182
+      ]
+     },
+     "idle": {
+      "file": "p2_house_idle.png",
+      "box": [
+       26,
+       130,
+       163,
+       231
+      ],
+      "smoke": [
+       [
+        154.0,
+        130.1,
+        0.511
+       ]
+      ],
+      "lamps": "p2_house_lamps.png"
+     }
+    },
+    "farm": {
+     "building": {
+      "file": "p2_farm_building.png",
+      "box": [
+       23,
+       295,
+       183,
+       70
+      ]
+     },
+     "idle": {
+      "file": "p2_farm_idle.png",
+      "box": [
+       30,
+       285,
+       158,
+       101
+      ]
+     }
+    },
+    "mill": {
+     "building": {
+      "file": "p2_mill_building.png",
+      "box": [
+       46,
+       118,
+       166,
+       246
+      ]
+     },
+     "idle": {
+      "file": "p2_mill_idle.png",
+      "box": [
+       38,
+       110,
+       163,
+       252
+      ],
+      "smoke": [
+       [
+        151.7,
+        199.3,
+        0.512
+       ]
+      ],
+      "lamps": "p2_mill_lamps.png"
+     }
+    },
+    "foundry": {
+     "building": {
+      "file": "p2_foundry_building.png",
+      "box": [
+       14,
+       218,
+       171,
+       146
+      ]
+     },
+     "idle": {
+      "file": "p2_foundry_idle.png",
+      "box": [
+       22,
+       69,
+       163,
+       293
+      ],
+      "smoke": [
+       [
+        169.6,
+        69.1,
+        0.512
+       ]
+      ],
+      "lamps": "p2_foundry_lamps.png"
+     }
+    },
+    "barracks": {
+     "building": {
+      "file": "p2_barracks_building.png",
+      "box": [
+       86,
+       17,
+       127,
+       348
+      ]
+     },
+     "idle": {
+      "file": "p2_barracks_idle.png",
+      "box": [
+       13,
+       12,
+       180,
+       350
+      ],
+      "smoke": [],
+      "lamps": "p2_barracks_lamps.png"
+     }
+    },
+    "gunsmith": {
+     "building": {
+      "file": "p2_gunsmith_building.png",
+      "box": [
+       74,
+       182,
+       131,
+       182
+      ]
+     },
+     "idle": {
+      "file": "p2_gunsmith_idle.png",
+      "box": [
+       82,
+       111,
+       112,
+       251
+      ],
+      "smoke": [],
+      "lamps": "p2_gunsmith_lamps.png"
+     }
+    },
+    "eden_workshop": {
+     "building": {
+      "file": "p2_eden_workshop_building.png",
+      "box": [
+       21,
+       172,
+       191,
+       192
+      ]
+     },
+     "idle": {
+      "file": "p2_eden_workshop_idle.png",
+      "box": [
+       26,
+       171,
+       168,
+       191
+      ],
+      "smoke": [],
+      "lamps": "p2_eden_workshop_lamps.png"
+     }
+    },
+    "builders_yard": {
+     "building": {
+      "file": "p2_builders_yard_building.png",
+      "box": [
+       71,
+       192,
+       141,
+       172
+      ]
+     },
+     "idle": {
+      "file": "p2_builders_yard_idle.png",
+      "box": [
+       22,
+       127,
+       171,
+       235
+      ],
+      "smoke": [
+       [
+        170.9,
+        245.1,
+        0.511
+       ]
+      ],
+      "lamps": "p2_builders_yard_lamps.png"
+     }
+    },
+    "infirmary": {
+     "building": {
+      "file": "p2_infirmary_building.png",
+      "box": [
+       13,
+       108,
+       194,
+       257
+      ]
+     },
+     "idle": {
+      "file": "p2_infirmary_idle.png",
+      "box": [
+       22,
+       74,
+       165,
+       288
+      ],
+      "smoke": [],
+      "lamps": "p2_infirmary_lamps.png"
+     }
+    }
+   },
+   "tier2": {
+    "at": [
+     1520,
+     386
+    ],
+    "size": [
+     214,
+     358
+    ],
+    "variant": "b",
+    "house": {
+     "building": {
+      "file": "p2_house2_building.png",
+      "box": [
+       13,
+       33,
+       190,
+       265
+      ]
+     },
+     "idle": {
+      "file": "p2_house2_idle.png",
+      "box": [
+       21,
+       12,
+       162,
+       285
+      ],
+      "smoke": [
+       [
+        148.0,
+        12.3,
+        0.511
+       ]
+      ],
+      "lamps": "p2_house2_lamps.png"
+     }
+    }
+   }
+  },
+  {
+   "id": 3,
+   "layer": "mid",
+   "parallax": 0.55,
+   "at": [
+    2348,
+    426
+   ],
+   "size": [
+    384,
+    654
+   ],
+   "px_per_m": 30.36,
+   "lot": {
+    "file": "p3_lot.png",
+    "box": [
+     52,
+     493,
+     289,
+     147
+    ]
+   },
+   "terrace": [
+    52,
+    538,
+    289,
+    102
+   ],
+   "kinds": {
+    "house": {
+     "building": {
+      "file": "p3_house_building.png",
+      "box": [
+       40,
+       251,
+       305,
+       295
+      ]
+     },
+     "idle": {
+      "file": "p3_house_idle.png",
+      "box": [
+       47,
+       159,
+       271,
+       399
+      ],
+      "smoke": [
+       [
+        93.4,
+        157.4,
+        0.998
+       ],
+       [
+        244.2,
+        190.2,
+        1.004
+       ]
+      ],
+      "lamps": "p3_house_lamps.png"
+     }
+    },
+    "farm": {
+     "building": {
+      "file": "p3_farm_building.png",
+      "box": [
+       44,
+       441,
+       318,
+       107
+      ]
+     },
+     "idle": {
+      "file": "p3_farm_idle.png",
+      "box": [
+       60,
+       414,
+       296,
+       179
+      ]
+     }
+    },
+    "mill": {
+     "building": {
+      "file": "p3_mill_building.png",
+      "box": [
+       84,
+       128,
+       286,
+       418
+      ]
+     },
+     "idle": {
+      "file": "p3_mill_idle.png",
+      "box": [
+       84,
+       129,
+       264,
+       411
+      ],
+      "smoke": [
+       [
+        273.2,
+        311.9,
+        1.004
+       ]
+      ],
+      "lamps": "p3_mill_lamps.png"
+     }
+    },
+    "foundry": {
+     "building": {
+      "file": "p3_foundry_building.png",
+      "box": [
+       31,
+       319,
+       261,
+       227
+      ]
+     },
+     "idle": {
+      "file": "p3_foundry_idle.png",
+      "box": [
+       38,
+       95,
+       253,
+       470
+      ],
+      "smoke": [
+       [
+        264.3,
+        89.3,
+        1.004
+       ]
+      ],
+      "lamps": "p3_foundry_lamps.png"
+     }
+    },
+    "barracks": {
+     "building": {
+      "file": "p3_barracks_building.png",
+      "box": [
+       125,
+       20,
+       239,
+       526
+      ]
+     },
+     "idle": {
+      "file": "p3_barracks_idle.png",
+      "box": [
+       13,
+       13,
+       308,
+       530
+      ],
+      "smoke": [
+       [
+        280.4,
+        244.8,
+        1.004
+       ]
+      ],
+      "lamps": "p3_barracks_lamps.png"
+     }
+    },
+    "gunsmith": {
+     "building": {
+      "file": "p3_gunsmith_building.png",
+      "box": [
+       111,
+       252,
+       253,
+       294
+      ]
+     },
+     "idle": {
+      "file": "p3_gunsmith_idle.png",
+      "box": [
+       115,
+       131,
+       211,
+       408
+      ],
+      "smoke": [],
+      "lamps": "p3_gunsmith_lamps.png"
+     }
+    },
+    "eden_workshop": {
+     "building": {
+      "file": "p3_eden_workshop_building.png",
+      "box": [
+       38,
+       231,
+       316,
+       316
+      ]
+     },
+     "idle": {
+      "file": "p3_eden_workshop_idle.png",
+      "box": [
+       47,
+       228,
+       269,
+       331
+      ],
+      "smoke": [],
+      "lamps": "p3_eden_workshop_lamps.png"
+     }
+    },
+    "builders_yard": {
+     "building": {
+      "file": "p3_builders_yard_building.png",
+      "box": [
+       31,
+       290,
+       215,
+       254
+      ]
+     },
+     "idle": {
+      "file": "p3_builders_yard_idle.png",
+      "box": [
+       34,
+       196,
+       291,
+       371
+      ],
+      "smoke": [
+       [
+        81.2,
+        347.3,
+        0.999
+       ]
+      ],
+      "lamps": "p3_builders_yard_lamps.png"
+     }
+    },
+    "infirmary": {
+     "building": {
+      "file": "p3_infirmary_building.png",
+      "box": [
+       33,
+       120,
+       338,
+       427
+      ]
+     },
+     "idle": {
+      "file": "p3_infirmary_idle.png",
+      "box": [
+       38,
+       67,
+       286,
+       495
+      ],
+      "smoke": [],
+      "lamps": "p3_infirmary_lamps.png"
+     }
+    }
+   },
+   "tier2": {
+    "at": [
+     2376,
+     500
+    ],
+    "size": [
+     346,
+     580
+    ],
+    "variant": "a",
+    "house": {
+     "building": {
+      "file": "p3_house2_building.png",
+      "box": [
+       13,
+       97,
+       319,
+       386
+      ]
+     },
+     "idle": {
+      "file": "p3_house2_idle.png",
+      "box": [
+       18,
+       12,
+       272,
+       471
+      ],
+      "smoke": [
+       [
+        65.4,
+        10.4,
+        0.998
+       ],
+       [
+        216.2,
+        32.2,
+        1.004
+       ]
+      ],
+      "lamps": "p3_house2_lamps.png"
+     }
+    }
+   }
+  },
+  {
+   "id": 4,
+   "layer": "far",
+   "parallax": 0.25,
+   "at": [
+    1244,
+    286
+   ],
+   "size": [
+    288,
+    420
+   ],
+   "px_per_m": 15.28,
+   "lot": {
+    "file": "p4_lot.png",
+    "box": [
+     20,
+     325,
+     239,
+     82
+    ]
+   },
+   "terrace": [
+    20,
+    352,
+    239,
+    55
+   ],
+   "kinds": {
+    "house": {
+     "building": {
+      "file": "p4_house_building.png",
+      "box": [
+       14,
+       173,
+       253,
+       184
+      ]
+     },
+     "idle": {
+      "file": "p4_house_idle.png",
+      "box": [
+       24,
+       132,
+       232,
+       222
+      ],
+      "smoke": [
+       [
+        172.1,
+        132.8,
+        0.509
+       ],
+       [
+        195.0,
+        155.7,
+        0.507
+       ]
+      ],
+      "lamps": "p4_house_lamps.png"
+     }
+    },
+    "farm": {
+     "building": {
+      "file": "p4_farm_building.png",
+      "box": [
+       12,
+       289,
+       248,
+       68
+      ]
+     },
+     "idle": {
+      "file": "p4_farm_idle.png",
+      "box": [
+       19,
+       278,
+       225,
+       100
+      ]
+     }
+    },
+    "mill": {
+     "building": {
+      "file": "p4_mill_building.png",
+      "box": [
+       26,
+       81,
+       250,
+       275
+      ]
+     },
+     "idle": {
+      "file": "p4_mill_idle.png",
+      "box": [
+       27,
+       83,
+       232,
+       272
+      ],
+      "smoke": [],
+      "lamps": "p4_mill_lamps.png"
+     }
+    },
+    "foundry": {
+     "building": {
+      "file": "p4_foundry_building.png",
+      "box": [
+       13,
+       212,
+       238,
+       144
+      ]
+     },
+     "idle": {
+      "file": "p4_foundry_idle.png",
+      "box": [
+       23,
+       67,
+       229,
+       288
+      ],
+      "smoke": [
+       [
+        235.5,
+        66.7,
+        0.507
+       ]
+      ],
+      "lamps": "p4_foundry_lamps.png"
+     }
+    },
+    "barracks": {
+     "building": {
+      "file": "p4_barracks_building.png",
+      "box": [
+       13,
+       16,
+       171,
+       340
+      ]
+     },
+     "idle": {
+      "file": "p4_barracks_idle.png",
+      "box": [
+       63,
+       11,
+       194,
+       343
+      ],
+      "smoke": [],
+      "lamps": "p4_barracks_lamps.png"
+     }
+    },
+    "gunsmith": {
+     "building": {
+      "file": "p4_gunsmith_building.png",
+      "box": [
+       49,
+       135,
+       191,
+       223
+      ]
+     },
+     "idle": {
+      "file": "p4_gunsmith_idle.png",
+      "box": [
+       60,
+       70,
+       163,
+       283
+      ],
+      "smoke": [],
+      "lamps": "p4_gunsmith_lamps.png"
+     }
+    },
+    "eden_workshop": {
+     "building": {
+      "file": "p4_eden_workshop_building.png",
+      "box": [
+       18,
+       154,
+       254,
+       203
+      ]
+     },
+     "idle": {
+      "file": "p4_eden_workshop_idle.png",
+      "box": [
+       26,
+       151,
+       230,
+       203
+      ],
+      "smoke": [],
+      "lamps": "p4_eden_workshop_lamps.png"
+     }
+    },
+    "builders_yard": {
+     "building": {
+      "file": "p4_builders_yard_building.png",
+      "box": [
+       115,
+       191,
+       160,
+       165
+      ]
+     },
+     "idle": {
+      "file": "p4_builders_yard_idle.png",
+      "box": [
+       23,
+       129,
+       236,
+       225
+      ],
+      "smoke": [],
+      "lamps": "p4_builders_yard_lamps.png"
+     }
+    },
+    "infirmary": {
+     "building": {
+      "file": "p4_infirmary_building.png",
+      "box": [
+       17,
+       51,
+       260,
+       306
+      ]
+     },
+     "idle": {
+      "file": "p4_infirmary_idle.png",
+      "box": [
+       28,
+       19,
+       231,
+       335
+      ],
+      "smoke": [],
+      "lamps": "p4_infirmary_lamps.png"
+     }
+    }
+   },
+   "tier2": {
+    "at": [
+     1244,
+     346
+    ],
+    "size": [
+     278,
+     360
+    ],
+    "variant": "b",
+    "house": {
+     "building": {
+      "file": "p4_house2_building.png",
+      "box": [
+       14,
+       70,
+       253,
+       227
+      ]
+     },
+     "idle": {
+      "file": "p4_house2_idle.png",
+      "box": [
+       25,
+       12,
+       231,
+       285
+      ],
+      "smoke": [
+       [
+        172.1,
+        11.6,
+        0.509
+       ],
+       [
+        195.0,
+        42.1,
+        0.507
+       ]
+      ],
+      "lamps": "p4_house2_lamps.png"
+     }
+    }
+   }
+  },
+  {
+   "id": 5,
+   "layer": "far",
+   "parallax": 0.25,
+   "at": [
+    1710,
+    318
+   ],
+   "size": [
+    232,
+    418
+   ],
+   "px_per_m": 14.98,
+   "lot": {
+    "file": "p5_lot.png",
+    "box": [
+     32,
+     325,
+     170,
+     80
+    ]
+   },
+   "terrace": [
+    32,
+    352,
+    170,
+    53
+   ],
+   "kinds": {
+    "house": {
+     "building": {
+      "file": "p5_house_building.png",
+      "box": [
+       22,
+       177,
+       198,
+       184
+      ]
+     },
+     "idle": {
+      "file": "p5_house_idle.png",
+      "box": [
+       30,
+       135,
+       169,
+       217
+      ],
+      "smoke": [
+       [
+        65.5,
+        132.4,
+        0.499
+       ]
+      ],
+      "lamps": "p5_house_lamps.png"
+     }
+    },
+    "farm": {
+     "building": {
+      "file": "p5_farm_building.png",
+      "box": [
+       29,
+       289,
+       189,
+       72
+      ]
+     },
+     "idle": {
+      "file": "p5_farm_idle.png",
+      "box": [
+       37,
+       279,
+       164,
+       98
+      ]
+     }
+    },
+    "mill": {
+     "building": {
+      "file": "p5_mill_building.png",
+      "box": [
+       22,
+       98,
+       154,
+       258
+      ]
+     },
+     "idle": {
+      "file": "p5_mill_idle.png",
+      "box": [
+       27,
+       91,
+       157,
+       263
+      ],
+      "smoke": [
+       [
+        52.7,
+        178.6,
+        0.498
+       ]
+      ],
+      "lamps": "p5_mill_lamps.png"
+     }
+    },
+    "foundry": {
+     "building": {
+      "file": "p5_foundry_building.png",
+      "box": [
+       40,
+       201,
+       180,
+       160
+      ]
+     },
+     "idle": {
+      "file": "p5_foundry_idle.png",
+      "box": [
+       40,
+       47,
+       160,
+       306
+      ],
+      "smoke": [
+       [
+        55.5,
+        46.7,
+        0.498
+       ]
+      ],
+      "lamps": "p5_foundry_lamps.png"
+     }
+    },
+    "barracks": {
+     "building": {
+      "file": "p5_barracks_building.png",
+      "box": [
+       22,
+       17,
+       126,
+       337
+      ]
+     },
+     "idle": {
+      "file": "p5_barracks_idle.png",
+      "box": [
+       29,
+       13,
+       182,
+       340
+      ],
+      "smoke": [
+       [
+        95.4,
+        172.6,
+        0.498
+       ]
+      ],
+      "lamps": "p5_barracks_lamps.png"
+     }
+    },
+    "gunsmith": {
+     "building": {
+      "file": "p5_gunsmith_building.png",
+      "box": [
+       45,
+       140,
+       164,
+       216
+      ]
+     },
+     "idle": {
+      "file": "p5_gunsmith_idle.png",
+      "box": [
+       54,
+       90,
+       137,
+       264
+      ],
+      "smoke": [],
+      "lamps": "p5_gunsmith_lamps.png"
+     }
+    },
+    "eden_workshop": {
+     "building": {
+      "file": "p5_eden_workshop_building.png",
+      "box": [
+       26,
+       162,
+       192,
+       199
+      ]
+     },
+     "idle": {
+      "file": "p5_eden_workshop_idle.png",
+      "box": [
+       32,
+       161,
+       166,
+       194
+      ],
+      "smoke": [],
+      "lamps": "p5_eden_workshop_lamps.png"
+     }
+    },
+    "builders_yard": {
+     "building": {
+      "file": "p5_builders_yard_building.png",
+      "box": [
+       80,
+       185,
+       130,
+       170
+      ]
+     },
+     "idle": {
+      "file": "p5_builders_yard_idle.png",
+      "box": [
+       35,
+       123,
+       163,
+       230
+      ],
+      "smoke": [
+       [
+        168.8,
+        245.5,
+        0.496
+       ]
+      ],
+      "lamps": "p5_builders_yard_lamps.png"
+     }
+    },
+    "infirmary": {
+     "building": {
+      "file": "p5_infirmary_building.png",
+      "box": [
+       22,
+       113,
+       185,
+       244
+      ]
+     },
+     "idle": {
+      "file": "p5_infirmary_idle.png",
+      "box": [
+       32,
+       82,
+       154,
+       272
+      ],
+      "smoke": [],
+      "lamps": "p5_infirmary_lamps.png"
+     }
+    }
+   },
+   "tier2": {
+    "at": [
+     1720,
+     374
+    ],
+    "size": [
+     222,
+     362
+    ],
+    "variant": "a",
+    "house": {
+     "building": {
+      "file": "p5_house2_building.png",
+      "box": [
+       14,
+       53,
+       194,
+       252
+      ]
+     },
+     "idle": {
+      "file": "p5_house2_idle.png",
+      "box": [
+       20,
+       13,
+       169,
+       284
+      ],
+      "smoke": [
+       [
+        55.5,
+        10.4,
+        0.499
+       ]
+      ],
+      "lamps": "p5_house2_lamps.png"
+     }
+    }
+   }
+  }
+ ],
+ "origin": [
+  -120,
+  -710.0
+ ],
+ "note": "Eden's five building places (round 12 B2 P2; S7 E4), drawn over the city's layers (art/env/eden: far, mid) by EdenPlacesView. A place's frame is `size` px with its top-left `at` in its layer's image px (layer px = image px + origin, as eden.json's layers); px_per_m: image px per metre across it. Every state of a place fills the same frame, pixel for pixel: lot (the empty lot's dressing, over the bare terrace the layer keeps; `terrace` is that terrace's box), and per kind (house, farm, and the perk buildings mill, barracks, foundry, gunsmith, eden_workshop, builders_yard, infirmary) building (scaffold over the footings, while it goes up; optional) and idle (standing). A box is [x, y, w, h] in frame px: where the state shows (the lot's includes its terrace). lamps: a house's or perk building's lit windows, the frame's size: R the light, G / R each window's own seed (0 .. 1) for when it lights at night. smoke: chimney tops [x, y, size] in frame px. Made by art_src/eden/make_eden_places.py.",
+ "note_tier2": "tier2 (AR1, the bigger house): per place, the house's tier 2 in its own frame, `at` / `size` as the place's (layer image px), with tier 1's x, width and bottom and its top raised to fit the taller row, so a tier-2 image sits (tier2.at - at) from tier 1's frame. variant: which of the two looks the place shows (a: tier 1's paints; b: repainted). house.building (going up over tier 1: the roofs off, the new storey rising, scaffold) and house.idle (standing, with smoke and lamps as tier 1's). The lot and its terrace stay tier 1's. Made by art_src/buildings/refs/make_eden_places_t2.py."
+}
